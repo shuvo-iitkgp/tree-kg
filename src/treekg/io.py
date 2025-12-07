@@ -13,7 +13,7 @@ def save_graph(kg: TreeKGGraph, path_prefix: str) -> None:
     Saves the graph into three formats:
     - {prefix}.pkl (pickle)
     - {prefix}.json (node+edge metadata)
-    - {prefix}.graphml (visualization compatible)
+    - {prefix}.graphml (visualization compatible, best effort)
     """
 
     # ensure directory exists
@@ -48,14 +48,37 @@ def save_graph(kg: TreeKGGraph, path_prefix: str) -> None:
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
 
-    # 3. GraphML
+    # 3. GraphML (optional, normalize attrs)
     graphml_path = f"{path_prefix}.graphml"
-    nx.write_graphml(kg.g, graphml_path)
+
+    def _norm(v):
+        if v is None:
+            return ""
+        if isinstance(v, (list, dict)):
+            return json.dumps(v, ensure_ascii=False)
+        return v
+
+    try:
+        H = kg.g.copy()
+        # normalize node attrs
+        for _, d in H.nodes(data=True):
+            for k, v in list(d.items()):
+                d[k] = _norm(v)
+        # normalize edge attrs
+        for _, _, d in H.edges(data=True):
+            for k, v in list(d.items()):
+                d[k] = _norm(v)
+
+        nx.write_graphml(H, graphml_path)
+    except Exception as e:
+        print(f"Warning: could not write GraphML ({e}). Skipping GraphML export.")
+        graphml_path = graphml_path + " (skipped)"
 
     print("Saved:")
     print(f" - {pkl_path}")
     print(f" - {json_path}")
     print(f" - {graphml_path}")
+
 
 
 def load_graph(path_prefix: str) -> TreeKGGraph:

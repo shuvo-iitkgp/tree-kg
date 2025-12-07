@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+
+venv/
+env/
+.env
+*.env
+
+*.log
+*.tmp
+*.temp
+*.out
+*.pyc
+
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# pkl files are huge LLM outputs
+*.pkl
+*.pickle
+
+# GraphML may be huge and low-value
+*.graphml
+
+# Stable JSON KG artifacts
+results/*.json
+results/*.pkl
+results/*.graphml
+
+# Optional: ignore large data folder produced by your tool
+data/*
