@@ -8,7 +8,7 @@ from src.treekg.explicit_kg import run_explicit_kg_batch, print_basic_stats, sam
 
 
 def main() -> None:
-    kg = load_graph("results/initial_kg_summarized")
+    kg = load_graph("results/initial_kg_explicit")
     print("Loaded KG summary:")
     print(kg.summary())
 
@@ -26,15 +26,16 @@ def main() -> None:
             kg,
             model="llama-3.1-8b-instant",
             max_chapters_per_run=2,
-            sleep_between=1.5,
+            sleep_between=4,
             save_callback=_save,
         )
 
         # detect if any chapters remain unprocessed
         remaining = 0
         for node_id, data in kg.g.nodes(data=True):
-            if data.get("layer") == "SUBSECTION" and not data.get("entities_extracted"):
-                remaining += 1
+            if "Subsection" in data.get("name") :
+                  if not data.get("entities_extracted"):
+                    remaining += 1
 
         print(f"Remaining subsections not processed: {remaining}")
 

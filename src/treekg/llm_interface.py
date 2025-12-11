@@ -33,7 +33,7 @@ def call_llm_messages(
     temperature: float = 0.2,
     timeout: int = 60,
     max_retries: int = 10,
-    base_wait: float = 8.0,
+    base_wait: float = 12.0,
 ) -> str:
     _check_api_key()
 
