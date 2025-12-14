@@ -12,7 +12,7 @@ from src.treekg.embeddings import embed_entities, tsne_entities_by_subsection
 
 def main() -> None:
     # 1. load explicit KG
-    path_prefix = "results/initial_kg_conv1_partial"  # adjust if needed
+    path_prefix = "results/entity_aggregation/initial_kg_conv1_aggr_partial"  # adjust if needed
     kg = load_graph(path_prefix)
     print("Loaded KG summary:", kg.summary())
 
@@ -36,11 +36,12 @@ def main() -> None:
         model="llama-3.1-8b-instant",
         max_entities_per_run=10_000_000,
         sleep_between=1.0,
-        overwrite=False,
+        overwrite=False, save_every=50,
+        save_prefix="results/entity_aggregation/initial_kg_conv1_aggr_partial"
     )
     aggregate_non_core_neighbors(kg)
-    save_graph(kg, "results/initial_kg_conv1_aggr")
-    print("Saved KG after aggregation to results/initial_kg_conv1_aggr.*")
+    save_graph(kg, "results/entity_aggregation/initial_kg_conv1_aggr")
+    print("Saved KG after aggregation to results/entity_aggregation/initial_kg_conv1_aggr.*")
 
 
 

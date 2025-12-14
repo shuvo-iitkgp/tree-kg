@@ -36,6 +36,6 @@ desktop.ini
 results/*.json
 results/*.pkl
 results/*.graphml
-
+results/*/*.json
 # Optional: ignore large data folder produced by your tool
 data/*

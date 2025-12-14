@@ -6,8 +6,8 @@ from src.treekg.io import load_graph, save_graph
 from src.treekg.entity_deduplication import entity_deduplication
 
 
-INPUT_PATH = "results/initial_kg_explicit"   # change if your explicit KG lives elsewhere
-OUTPUT_PATH = "results/initial_kg_dedup"     # prefix for saving after dedup
+INPUT_PATH = "results/entity_aggregation/initial_kg_conv1_aggr_partial"   # change if your explicit KG lives elsewhere
+OUTPUT_PATH = "results/entity_deduplication/initial_kg_dedup_2"     # prefix for saving after dedup
 
 
 def main() -> None:
