@@ -1,0 +1,501 @@
+u,v,stage,relation_label,pred_score,llm_strength,kind,edge_type,u_subsec,v_subsec,u_book,v_book,u_label,v_label
+FCA::subsec::1.4.3::ent::1,FCA::subsec::1.4.3::ent::11,stage1,influences,2.1377250790596007,8,horizontal,entity_related,1.4.3,1.4.3,FCA,FCA,Student,Student Interaction
+FCA::subsec::1.4.3::ent::11,FCA::subsec::1.4.3::ent::5,stage1,influenced by,2.131030035018921,8,horizontal,entity_related,1.4.3,1.4.3,FCA,FCA,Student Interaction,Preferences
+FCA::subsec::1.4.4::ent::0,FCA::subsec::1.4.4::ent::6,stage1,depends on,2.1208063125610352,9,horizontal,entity_related,1.4.4,1.4.4,FCA,FCA,Trading Agent,User Preferences
+FCA::subsec::1.5.2::ent::3,FCA::subsec::1.5.2::ent::4,stage1,is a type of,2.151280105113983,8,horizontal,entity_related,1.5.2,1.5.2,FCA,FCA,Finite Horizon Planner,Indefinite Horizon Planner
+FCA::subsec::1.5.2::ent::3,FCA::subsec::1.5.2::ent::5,stage1,is a type of,2.1343406677246093,8,horizontal,entity_related,1.5.2,1.5.2,FCA,FCA,Finite Horizon Planner,Infinite Horizon Planner
+FCA::subsec::1.5.2::ent::4,FCA::subsec::1.5.2::ent::5,stage1,is a type of,2.1460440039634703,8,horizontal,entity_related,1.5.2,1.5.2,FCA,FCA,Indefinite Horizon Planner,Infinite Horizon Planner
+FCA::subsec::1.5.8::ent::0,FCA::subsec::1.5.8::ent::4,stage1,is a type of,2.123071277141571,9,horizontal,entity_related,1.5.8,1.5.8,FCA,FCA,Multiagent Setting,Multiple Agent Reasoning
+FCA::subsec::1.5.8::ent::1,FCA::subsec::1.5.9::ent::4,stage2,is a type of,0.7716775059700012,8,horizontal,entity_related,1.5.8,1.5.9,FCA,FCA,Agent,Agent
+FCA::subsec::1.5.9::ent::1,FCA::subsec::1.5.9::ent::4,stage1,is a type of,2.12785165309906,8,horizontal,entity_related,1.5.9,1.5.9,FCA,FCA,Offline Reasoning,Agent
+FCA::subsec::1.5.9::ent::2,FCA::subsec::1.5.9::ent::4,stage1,is a form of,2.1245826482772827,8,horizontal,entity_related,1.5.9,1.5.9,FCA,FCA,Online Reasoning,Agent
+FCA::subsec::1.6.2::ent::1,FCA::subsec::1.6.3::ent::1,stage2,is a refinement of,0.8153746247291566,8,horizontal,entity_related,1.6.2,1.6.3,FCA,FCA,Solution,Solution
+FCA::subsec::10.2.2::ent::0,FCA::subsec::10.2.2::ent::4,stage1,is related to,2.1228683233261108,9,horizontal,entity_related,10.2.2,10.2.2,FCA,FCA,Bayes Classifier,Classification
+FCA::subsec::10.2.4::ent::1,FCA::subsec::10.2.4::ent::2,stage1,is a type of,2.160971963405609,9,horizontal,entity_related,10.2.4,10.2.4,FCA,FCA,Minimum Description Length (MDL) principle,Model
+FCA::subsec::10.2.4::ent::1,FCA::subsec::10.2.4::ent::3,stage1,relevant to,2.1557135820388793,7,horizontal,entity_related,10.2.4,10.2.4,FCA,FCA,Minimum Description Length (MDL) principle,Data
+FCA::subsec::10.2.4::ent::2,FCA::subsec::10.2.4::ent::6,stage1,measured by,2.1222142934799195,8,horizontal,entity_related,10.2.4,10.2.4,FCA,FCA,Model,Bits
+FCA::subsec::10.3.2::ent::1,FCA::subsec::10.3.2::ent::2,stage1,is a key component of,2.1438119411468506,9,horizontal,entity_related,10.3.2,10.3.2,FCA,FCA,Naive Bayes Classifier,Soft Clustering
+FCA::subsec::10.3.2::ent::1,FCA::subsec::10.3.2::ent::6,stage1,part of,2.1389798879623414,9,horizontal,entity_related,10.3.2,10.3.2,FCA,FCA,Naive Bayes Classifier,M-Step
+FCA::subsec::10.3.2::ent::1,FCA::subsec::10.3.2::ent::5,stage1,part of,2.1367289423942566,9,horizontal,entity_related,10.3.2,10.3.2,FCA,FCA,Naive Bayes Classifier,E-Step
+FCA::subsec::10.3.2::ent::1,FCA::subsec::10.3.2::ent::4,stage1,is a type of,2.132528066635132,9,horizontal,entity_related,10.3.2,10.3.2,FCA,FCA,Naive Bayes Classifier,Probability Distribution
+FCA::subsec::10.3.2::ent::2,FCA::subsec::10.3.2::ent::6,stage1,part of,2.143470621109009,9,horizontal,entity_related,10.3.2,10.3.2,FCA,FCA,Soft Clustering,M-Step
+FCA::subsec::10.3.2::ent::5,FCA::subsec::10.3.2::ent::6,stage1,parts of,2.1687986135482786,10,horizontal,entity_related,10.3.2,10.3.2,FCA,FCA,E-Step,M-Step
+FCA::subsec::10.4.1::ent::0,FCA::subsec::10.4.1::ent::2,stage1,uses,2.1295527100563048,9,horizontal,entity_related,10.4.1,10.4.1,FCA,FCA,Hidden Variable,Expectation-Maximization Algorithm
+FCA::subsec::10.4.1::ent::0,FCA::subsec::10.4.4::ent::1,stage2,related concept,0.7692879438400269,8,horizontal,entity_related,10.4.1,10.4.4,FCA,FCA,Hidden Variable,Hidden Variables
+FCA::subsec::10.4.1::ent::1,FCA::subsec::10.4.3::ent::0,stage2,same concept,0.8151325464248658,9,horizontal,entity_related,10.4.1,10.4.3,FCA,FCA,Belief Network,Belief Network
+FCA::subsec::10.4.1::ent::1,FCA::subsec::10.4.4::ent::0,stage2,is a variant of,0.8130291938781739,8,horizontal,entity_related,10.4.1,10.4.4,FCA,FCA,Belief Network,Belief Network
+FCA::subsec::10.4.3::ent::0,FCA::subsec::10.4.4::ent::0,stage2,is a type of,0.8051653861999511,8,horizontal,entity_related,10.4.3,10.4.4,FCA,FCA,Belief Network,Belief Network
+FCA::subsec::11.1.1::ent::1,FCA::subsec::11.1.1::ent::4,stage1,illustrates,2.12326865196228,8,horizontal,entity_related,11.1.1,11.1.1,FCA,FCA,Interventions,Example 11.3
+FCA::subsec::11.3.1::ent::0,FCA::subsec::11.3.3::ent::1,stage2,alternative to,0.817566990852356,8,horizontal,entity_related,11.3.1,11.3.3,FCA,FCA,Backdoor Criterion,Backdoor Criterion
+FCA::subsec::11.3.1::ent::1,FCA::subsec::11.3.3::ent::2,stage2,is a type of,0.7933610200881958,9,horizontal,entity_related,11.3.1,11.3.3,FCA,FCA,Confounder,Confounding Variables
+FCA::subsec::11.3.1::ent::2,FCA::subsec::11.3.1::ent::3,stage1,estimated from,2.1281620025634767,8,horizontal,entity_related,11.3.1,11.3.1,FCA,FCA,Causal Effect,Observational Data
+FCA::subsec::11.3.1::ent::2,FCA::subsec::11.3.3::ent::1,stage2,is related to,0.7706418514251709,8,horizontal,entity_related,11.3.1,11.3.3,FCA,FCA,Causal Effect,Backdoor Criterion
+FCA::subsec::11.3.3::ent::4,FCA::subsec::11.3.3::ent::5,stage1,is used in,2.1268202900886535,8,horizontal,entity_related,11.3.3,11.3.3,FCA,FCA,Do-Calculus,Network
+FCA::subsec::11.3.4::ent::0,FCA::subsec::11.3.4::ent::4,stage1,is a type of,2.1341455459594725,8,horizontal,entity_related,11.3.4,11.3.4,FCA,FCA,Simpson's Paradox,Subpopulation
+FCA::subsec::12.2.1::ent::0,FCA::subsec::12.2.1::ent::1,stage1,is a type of,2.1284199237823485,9,horizontal,entity_related,12.2.1,12.2.1,FCA,FCA,Decision Network,Decision Node
+FCA::subsec::12.3.1::ent::0,FCA::subsec::12.3.1::ent::1,stage1,is a component of,2.1212476968765257,9,horizontal,entity_related,12.3.1,12.3.1,FCA,FCA,Decision Network,Chance Node
+FCA::subsec::12.3.1::ent::0,FCA::subsec::12.3.3::ent::0,stage2,is a type of,0.7891232013702393,8,horizontal,entity_related,12.3.1,12.3.3,FCA,FCA,Decision Network,Decision Network
+FCA::subsec::12.3.3::ent::0,FCA::subsec::12.3.3::ent::5,stage1,is a key component of,2.151278924942017,9,horizontal,entity_related,12.3.3,12.3.3,FCA,FCA,Decision Network,Decision Function
+FCA::subsec::12.3.3::ent::0,FCA::subsec::12.3.3::ent::4,stage1,is related to,2.1392151713371277,8,horizontal,entity_related,12.3.3,12.3.3,FCA,FCA,Decision Network,Policy
+FCA::subsec::12.3.3::ent::4,FCA::subsec::12.3.3::ent::5,stage1,is a type of,2.1460343480110167,9,horizontal,entity_related,12.3.3,12.3.3,FCA,FCA,Policy,Decision Function
+FCA::subsec::12.3.4::ent::2,FCA::subsec::12.3.4::ent::3,stage1,is a type of,2.1296908617019654,9,horizontal,entity_related,12.3.4,12.3.4,FCA,FCA,Decision Node,Decision Variable
+FCA::subsec::12.5.1::ent::0,FCA::subsec::12.5.3::ent::2,stage2,is a refinement of,0.8142846107482911,8,horizontal,entity_related,12.5.1,12.5.3,FCA,FCA,Policy,Policy
+FCA::subsec::12.5.1::ent::1,FCA::subsec::12.5.3::ent::1,stage2,same concept,0.86370849609375,9,horizontal,entity_related,12.5.1,12.5.3,FCA,FCA,Markov Decision Process,Markov Decision Process
+FCA::subsec::12.5.1::ent::1,FCA::subsec::12.5.2::ent::1,stage2,is a type of,0.8315012097358704,9,horizontal,entity_related,12.5.1,12.5.2,FCA,FCA,Markov Decision Process,MDP
+FCA::subsec::12.5.1::ent::1,FCA::subsec::12.5.4::ent::1,stage2,same concept,0.8068352222442627,9,horizontal,entity_related,12.5.1,12.5.4,FCA,FCA,Markov Decision Process,Markov Decision Process
+FCA::subsec::12.5.1::ent::1,FCA::subsec::12.5.3::ent::2,stage2,contains,0.7760579109191894,9,horizontal,entity_related,12.5.1,12.5.3,FCA,FCA,Markov Decision Process,Policy
+FCA::subsec::12.5.2::ent::0,FCA::subsec::12.5.3::ent::3,stage2,is a part of,0.825563371181488,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Value Iteration,Value Function
+FCA::subsec::12.5.2::ent::0,FCA::subsec::12.5.3::ent::0,stage2,complementary methods,0.822037410736084,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Value Iteration,Policy Iteration
+FCA::subsec::12.5.2::ent::0,FCA::subsec::12.5.3::ent::4,stage2,is related to,0.7869487881660462,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Value Iteration,Q-Value
+FCA::subsec::12.5.2::ent::0,FCA::subsec::12.5.3::ent::1,stage2,is a type of,0.7710501194000244,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Value Iteration,Markov Decision Process
+FCA::subsec::12.5.2::ent::1,FCA::subsec::12.5.3::ent::1,stage2,is a type of,0.8589768290519715,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,MDP,Markov Decision Process
+FCA::subsec::12.5.2::ent::1,FCA::subsec::12.5.3::ent::0,stage2,applies to,0.7981919646263123,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,MDP,Policy Iteration
+FCA::subsec::12.5.2::ent::1,FCA::subsec::12.5.4::ent::1,stage2,is a type of,0.7718337893486023,8,horizontal,entity_related,12.5.2,12.5.4,FCA,FCA,MDP,Markov Decision Process
+FCA::subsec::12.5.2::ent::2,FCA::subsec::12.5.3::ent::3,stage2,is a type of,0.7961528778076172,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Value Function,Value Function
+FCA::subsec::12.5.2::ent::2,FCA::subsec::12.5.3::ent::4,stage2,related concept,0.7760987877845764,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Value Function,Q-Value
+FCA::subsec::12.5.2::ent::3,FCA::subsec::12.5.3::ent::4,stage2,related to,0.7740861654281617,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Q-Function,Q-Value
+FCA::subsec::12.5.2::ent::4,FCA::subsec::12.5.3::ent::0,stage2,is a type of,0.8450815916061402,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Policy,Policy Iteration
+FCA::subsec::12.5.2::ent::4,FCA::subsec::12.5.3::ent::2,stage2,is a type of,0.798181414604187,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Policy,Policy
+FCA::subsec::12.5.2::ent::4,FCA::subsec::12.5.3::ent::3,stage2,is a component of,0.7943228960037232,9,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Policy,Value Function
+FCA::subsec::12.5.2::ent::4,FCA::subsec::12.5.3::ent::4,stage2,related to,0.7917021274566651,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Policy,Q-Value
+FCA::subsec::12.5.2::ent::4,FCA::subsec::12.5.3::ent::1,stage2,part of,0.7721686363220215,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Policy,Markov Decision Process
+FCA::subsec::12.5.2::ent::6,FCA::subsec::12.5.3::ent::3,stage2,used in conjunction with,0.7984348297119142,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Reward Function,Value Function
+FCA::subsec::12.5.2::ent::6,FCA::subsec::12.5.3::ent::4,stage2,related to,0.7841139793395997,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Reward Function,Q-Value
+FCA::subsec::12.5.2::ent::7,FCA::subsec::12.5.3::ent::4,stage2,related to,0.799854326248169,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Transition Model,Q-Value
+FCA::subsec::12.5.2::ent::7,FCA::subsec::12.5.3::ent::0,stage2,used in conjunction with,0.7918422818183899,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Transition Model,Policy Iteration
+FCA::subsec::12.5.2::ent::7,FCA::subsec::12.5.3::ent::3,stage2,is used with,0.7810134172439576,8,horizontal,entity_related,12.5.2,12.5.3,FCA,FCA,Transition Model,Value Function
+FCA::subsec::12.5.3::ent::1,FCA::subsec::12.5.4::ent::1,stage2,,0.7967279434204102,9,horizontal,entity_related,12.5.3,12.5.4,FCA,FCA,Markov Decision Process,Markov Decision Process
+FCA::subsec::13.4.1::ent::0,FCA::subsec::13.4.1::ent::5,stage1,related to,2.1450136423110964,8,horizontal,entity_related,13.4.1,13.4.1,FCA,FCA,Q-learning,Reward
+FCA::subsec::13.4.1::ent::1,FCA::subsec::13.4.1::ent::5,stage1,is a type of,2.138581705093384,8,horizontal,entity_related,13.4.1,13.4.1,FCA,FCA,"Q*(s,a)",Reward
+FCA::subsec::13.4.1::ent::3,FCA::subsec::13.4.1::ent::5,stage1,measured by,2.1213491916656495,8,horizontal,entity_related,13.4.1,13.4.1,FCA,FCA,Agent,Reward
+FCA::subsec::14.2.1::ent::0,FCA::subsec::14.2.3::ent::4,stage2,is a type of,0.8134124994277955,8,horizontal,entity_related,14.2.1,14.2.3,FCA,FCA,Normal-Form Game,Normal-Form Game
+FCA::subsec::14.2.1::ent::1,FCA::subsec::14.2.2::ent::3,stage2,is a type of,0.8020975828170777,8,horizontal,entity_related,14.2.1,14.2.2,FCA,FCA,Agent,Agent
+FCA::subsec::14.2.1::ent::1,FCA::subsec::14.2.3::ent::2,stage2,is a type of,0.7781102299690247,8,horizontal,entity_related,14.2.1,14.2.3,FCA,FCA,Agent,Agent
+FCA::subsec::14.2.1::ent::3,FCA::subsec::14.2.2::ent::6,stage2,is a type of,0.8175114870071412,8,horizontal,entity_related,14.2.1,14.2.2,FCA,FCA,Outcome,Outcome
+FCA::subsec::14.7.1::ent::1,FCA::subsec::14.7.1::ent::4,stage1,applies to,2.1291285276412966,8,horizontal,entity_related,14.7.1,14.7.1,FCA,FCA,Single-Agent Reinforcement Learning Algorithms,Zero-Sum Games
+FCA::subsec::14.7.1::ent::1,FCA::subsec::14.7.1::ent::3,stage1,uses,2.1225974559783936,9,horizontal,entity_related,14.7.1,14.7.1,FCA,FCA,Single-Agent Reinforcement Learning Algorithms,Q-Learning
+FCA::subsec::14.7.2::ent::1,FCA::subsec::14.7.3::ent::7,stage2,is a type of,0.7860243916511536,8,horizontal,entity_related,14.7.2,14.7.3,FCA,FCA,Stochastic Policy,Stochastic Policy
+FCA::subsec::15.3.1::ent::1,FCA::subsec::15.3.2::ent::2,stage2,is a type of,0.8119459390640259,8,horizontal,entity_related,15.3.1,15.3.2,FCA,FCA,Domain,Domain
+FCA::subsec::15.5.1::ent::0,FCA::subsec::15.5.3::ent::4,stage2,same concept,0.7770848035812379,9,horizontal,entity_related,15.5.1,15.5.3,FCA,FCA,Substitution,Substitution
+FCA::subsec::15.5.2::ent::3,FCA::subsec::15.5.4::ent::3,stage2,is a type of,0.7980656862258911,8,horizontal,entity_related,15.5.2,15.5.4,FCA,FCA,Knowledge Base,Knowledge Base
+FCA::subsec::15.7.2::ent::4,FCA::subsec::15.7.3::ent::6,stage2,is a type of,0.793203091621399,8,horizontal,entity_related,15.7.2,15.7.3,FCA,FCA,Database Query,Database Query
+FCA::subsec::16.1.2::ent::2,FCA::subsec::16.1.3::ent::3,stage2,describes the same knowledge graph,0.797699761390686,8,horizontal,entity_related,16.1.2,16.1.3,FCA,FCA,Wikidata,Wikidata
+FCA::subsec::16.2.1::ent::0,FCA::subsec::16.2.2::ent::0,stage2,same concept,0.8161725997924805,8,horizontal,entity_related,16.2.1,16.2.2,FCA,FCA,Class,Class
+FCA::subsec::16.2.1::ent::0,FCA::subsec::16.2.2::ent::2,stage2,is a type of,0.7722526788711548,9,horizontal,entity_related,16.2.1,16.2.2,FCA,FCA,Class,Superclass
+FCA::subsec::16.2.1::ent::1,FCA::subsec::16.2.2::ent::6,stage2,differentiate into,0.8213231921195984,8,horizontal,entity_related,16.2.1,16.2.2,FCA,FCA,Property,Property
+FCA::subsec::2.1.1::ent::5,FCA::subsec::2.1.3::ent::3,stage2,is a type of,0.7726856231689454,8,horizontal,entity_related,2.1.1,2.1.3,FCA,FCA,Command,Command Function
+FCA::subsec::2.1.2::ent::0,FCA::subsec::2.1.3::ent::1,stage2,is a type of,0.80227689743042,8,horizontal,entity_related,2.1.2,2.1.3,FCA,FCA,Belief State,Belief State
+FCA::subsec::2.1.2::ent::5,FCA::subsec::2.1.3::ent::0,stage2,is a type of,0.8048966646194459,8,horizontal,entity_related,2.1.2,2.1.3,FCA,FCA,Agent,Agent
+FCA::subsec::2.3.2::ent::0,FCA::subsec::2.3.3::ent::0,stage2,is a type of,0.7808554172515869,8,horizontal,entity_related,2.3.2,2.3.3,FCA,FCA,Agent,Agent
+FCA::subsec::3.5.1::ent::0,FCA::subsec::3.5.1::ent::2,stage1,is a,2.1354119777679443,8,horizontal,entity_related,3.5.1,3.5.1,FCA,FCA,Breadth-First Search,Path
+FCA::subsec::3.5.1::ent::0,FCA::subsec::3.5.4::ent::1,stage2,same concept,0.8500220775604248,9,horizontal,entity_related,3.5.1,3.5.4,FCA,FCA,Breadth-First Search,Breadth-First Search
+FCA::subsec::3.5.1::ent::1,FCA::subsec::3.5.2::ent::1,stage2,"related concept, differing context",0.7854609489440918,8,horizontal,entity_related,3.5.1,3.5.2,FCA,FCA,Frontier,Frontier
+FCA::subsec::3.5.1::ent::2,FCA::subsec::3.5.4::ent::1,stage2,is a part of,0.7757665872573853,8,horizontal,entity_related,3.5.1,3.5.4,FCA,FCA,Path,Breadth-First Search
+FCA::subsec::3.5.2::ent::0,FCA::subsec::3.5.3::ent::1,stage2,is a variant of,0.7911392211914063,8,horizontal,entity_related,3.5.2,3.5.3,FCA,FCA,Depth-First Search,Depth-First Search
+FCA::subsec::3.5.3::ent::2,FCA::subsec::3.5.4::ent::1,stage2,same concept,0.781463885307312,9,horizontal,entity_related,3.5.3,3.5.4,FCA,FCA,Breadth-First Search,Breadth-First Search
+FCA::subsec::3.6.1::ent::2,FCA::subsec::3.6.3::ent::0,stage2,is a type of,0.8385433673858643,9,horizontal,entity_related,3.6.1,3.6.3,FCA,FCA,Heuristic function,Heuristic Function
+FCA::subsec::3.6.1::ent::2,FCA::subsec::3.6.2::ent::1,stage2,is a type of,0.8160873413085937,8,horizontal,entity_related,3.6.1,3.6.2,FCA,FCA,Heuristic function,Heuristic
+FCA::subsec::3.6.1::ent::2,FCA::subsec::3.6.3::ent::2,stage2,related to,0.7742295026779176,8,horizontal,entity_related,3.6.1,3.6.3,FCA,FCA,Heuristic function,Goal
+FCA::subsec::3.6.1::ent::3,FCA::subsec::3.6.2::ent::3,stage2,is a type of,0.7857715845108033,10,horizontal,entity_related,3.6.1,3.6.2,FCA,FCA,Goal node,Goal
+FCA::subsec::3.6.2::ent::1,FCA::subsec::3.6.3::ent::0,stage2,is a type of,0.7829021215438843,9,horizontal,entity_related,3.6.2,3.6.3,FCA,FCA,Heuristic,Heuristic Function
+FCA::subsec::3.6.2::ent::2,FCA::subsec::3.6.3::ent::4,stage2,has the same meaning under different contexts,0.8127192735671998,7,horizontal,entity_related,3.6.2,3.6.3,FCA,FCA,Path,Path
+FCA::subsec::3.7.2::ent::0,FCA::subsec::3.7.2::ent::6,stage1,is related to,2.121935772895813,8,horizontal,entity_related,3.7.2,3.7.2,FCA,FCA,Multiple-Path Pruning,Optimal Path
+FCA::subsec::3.8.2::ent::3,FCA::subsec::3.8.2::ent::4,stage1,part of,2.1237258434295656,9,horizontal,entity_related,3.8.2,3.8.2,FCA,FCA,Node,Goal Node
+FCA::subsec::4.1.1::ent::3,FCA::subsec::4.1.2::ent::1,stage2,is a type of,0.8229525804519654,8,horizontal,entity_related,4.1.1,4.1.2,FCA,FCA,Variable,Variable
+FCA::subsec::4.1.1::ent::3,FCA::subsec::4.1.3::ent::1,stage2,is a type of,0.7816852569580078,9,horizontal,entity_related,4.1.1,4.1.3,FCA,FCA,Variable,Variable
+FCA::subsec::4.1.2::ent::0,FCA::subsec::4.1.3::ent::3,stage2,is a type of,0.829647696018219,9,horizontal,entity_related,4.1.2,4.1.3,FCA,FCA,Constraint,Constraint
+FCA::subsec::4.1.2::ent::1,FCA::subsec::4.1.3::ent::1,stage2,semantically equivalent,0.8066070914268494,8,horizontal,entity_related,4.1.2,4.1.3,FCA,FCA,Variable,Variable
+FCA::subsec::4.6.2::ent::2,FCA::subsec::4.6.5::ent::0,stage2,is a variant of,0.8009264588356019,8,horizontal,entity_related,4.6.2,4.6.5,FCA,FCA,Random Restart,Random Restart
+FCA::subsec::4.8.1::ent::2,FCA::subsec::4.8.2::ent::3,stage2,different definitions of,0.8129091739654541,8,horizontal,entity_related,4.8.1,4.8.2,FCA,FCA,Assignment,Assignment
+FCA::subsec::5.1.1::ent::0,FCA::subsec::5.1.2::ent::6,stage2,is a type of,0.8349236011505127,8,horizontal,entity_related,5.1.1,5.1.2,FCA,FCA,Proposition,Proposition
+FCA::subsec::5.1.1::ent::0,FCA::subsec::5.1.2::ent::0,stage2,is a part of,0.7681908130645752,9,horizontal,entity_related,5.1.1,5.1.2,FCA,FCA,Proposition,Propositional Calculus
+FCA::subsec::5.2.1::ent::0,FCA::subsec::5.2.2::ent::1,stage2,is a type of,0.857589590549469,9,horizontal,entity_related,5.2.1,5.2.2,FCA,FCA,Constraint Satisfaction Problem (CSP),Constraint Satisfaction Problems (CSPs)
+FCA::subsec::5.2.1::ent::2,FCA::subsec::5.2.2::ent::1,stage2,is a type of,0.7856950163841248,8,horizontal,entity_related,5.2.1,5.2.2,FCA,FCA,Clause,Constraint Satisfaction Problems (CSPs)
+FCA::subsec::5.2.1::ent::3,FCA::subsec::5.2.2::ent::2,stage2,is a type of,0.8171266078948974,8,horizontal,entity_related,5.2.1,5.2.2,FCA,FCA,Propositional Satisfiability Problem,Propositional Satisfiability Problems
+FCA::subsec::5.2.1::ent::3,FCA::subsec::5.2.2::ent::1,stage2,is a type of,0.7830685973167419,8,horizontal,entity_related,5.2.1,5.2.2,FCA,FCA,Propositional Satisfiability Problem,Constraint Satisfaction Problems (CSPs)
+FCA::subsec::5.3.1::ent::0,FCA::subsec::5.3.2::ent::2,stage2,is a type of,0.8044468760490417,8,horizontal,entity_related,5.3.1,5.3.2,FCA,FCA,Knowledge Base,Knowledge Base
+FCA::subsec::5.3.1::ent::4,FCA::subsec::5.3.2::ent::4,stage2,is a type of,0.8184639573097229,8,horizontal,entity_related,5.3.1,5.3.2,FCA,FCA,Consequence,Consequence
+FCA::subsec::5.5.1::ent::2,FCA::subsec::5.5.2::ent::1,stage2,is a type of,0.8041586995124818,8,horizontal,entity_related,5.5.1,5.5.2,FCA,FCA,Algorithm,Debug False Algorithm
+FCA::subsec::5.5.1::ent::3,FCA::subsec::5.5.2::ent::4,stage2,is a type of,0.8458194494247436,8,horizontal,entity_related,5.5.1,5.5.2,FCA,FCA,Knowledge Base,Knowledge Base
+FCA::subsec::5.6.1::ent::2,FCA::subsec::5.6.4::ent::2,stage2,is a type of,0.8592596054077148,8,horizontal,entity_related,5.6.1,5.6.4,FCA,FCA,Knowledge Base,Knowledge Base
+FCA::subsec::5.6.1::ent::2,FCA::subsec::5.6.2::ent::4,stage2,is a type of,0.7729271292686463,8,horizontal,entity_related,5.6.1,5.6.2,FCA,FCA,Knowledge Base,Knowledge Base (KB)
+FCA::subsec::5.6.2::ent::1,FCA::subsec::5.6.4::ent::4,stage2,is a type of,0.7901066064834594,8,horizontal,entity_related,5.6.2,5.6.4,FCA,FCA,Conflict,Conflict
+FCA::subsec::5.6.2::ent::4,FCA::subsec::5.6.4::ent::2,stage2,is a type of,0.7965049982070923,9,horizontal,entity_related,5.6.2,5.6.4,FCA,FCA,Knowledge Base (KB),Knowledge Base
+FCA::subsec::5.6.3::ent::0,FCA::subsec::5.6.3::ent::3,stage1,identifies,2.1251460552215575,9,horizontal,entity_related,5.6.3,5.6.3,FCA,FCA,Consistency-Based Diagnosis,Faulty Components
+FCA::subsec::6.1.1::ent::1,FCA::subsec::6.1.1::ent::2,stage1,is a type of,2.121284568309784,8,horizontal,entity_related,6.1.1,6.1.1,FCA,FCA,State,Action
+FCA::subsec::6.1.2::ent::0,FCA::subsec::6.1.3::ent::1,stage2,is a type of,0.8382181763648987,8,horizontal,entity_related,6.1.2,6.1.3,FCA,FCA,STRIPS Representation,STRIPS
+FCA::subsec::6.1.2::ent::3,FCA::subsec::6.1.3::ent::1,stage2,defined in,0.7699934363365173,8,horizontal,entity_related,6.1.2,6.1.3,FCA,FCA,Effects,STRIPS
+FCA::subsec::6.1.2::ent::4,FCA::subsec::6.1.3::ent::1,stage2,is a subset of,0.77267085313797,8,horizontal,entity_related,6.1.2,6.1.3,FCA,FCA,STRIPS Assumption,STRIPS
+FCA::subsec::6.1.3::ent::2,FCA::subsec::6.1.3::ent::3,stage1,complement,2.1275134801864626,8,horizontal,entity_related,6.1.3,6.1.3,FCA,FCA,Causal Rules,Frame Rules
+FCA::subsec::6.4.1::ent::1,FCA::subsec::6.4.1::ent::3,stage1,is a part of,2.125723052024841,8,horizontal,entity_related,6.4.1,6.4.1,FCA,FCA,State Features,CSP Representation
+FCA::subsec::7.4.3::ent::2,FCA::subsec::7.4.3::ent::3,stage1,part of,2.1258729696273804,9,horizontal,entity_related,7.4.3,7.4.3,FCA,FCA,Training Set,Validation Set
+FCA::subsec::7.5.1::ent::0,FCA::subsec::7.5.2::ent::2,stage2,is a variant of,0.8373147010803222,9,horizontal,entity_related,7.5.1,7.5.2,FCA,FCA,Boosting,Boosting
+FCA::subsec::7.5.1::ent::0,FCA::subsec::7.5.2::ent::0,stage2,is a type of,0.7738863587379456,9,horizontal,entity_related,7.5.1,7.5.2,FCA,FCA,Boosting,Gradient-Boosted Trees
+FCA::subsec::7.5.2::ent::1,FCA::subsec::7.5.2::ent::7,stage1,part of,2.1276875376701354,9,horizontal,entity_related,7.5.2,7.5.2,FCA,FCA,Decision Trees,Model
+FCA::subsec::7.5.2::ent::2,FCA::subsec::7.5.2::ent::7,stage1,is a type of,2.1240989208221435,9,horizontal,entity_related,7.5.2,7.5.2,FCA,FCA,Boosting,Model
+FCA::subsec::8.2.2::ent::0,FCA::subsec::8.2.3::ent::3,stage2,is a variant of,0.7936911821365357,8,horizontal,entity_related,8.2.2,8.2.3,FCA,FCA,RMS-Prop,RMS-Prop
+FCA::subsec::8.5.2::ent::0,FCA::subsec::8.5.3::ent::1,stage2,is a type of,0.7993728876113892,9,horizontal,entity_related,8.5.2,8.5.3,FCA,FCA,Recurrent Neural Network,Recurrent Neural Network
+FCA::subsec::8.5.3::ent::0,FCA::subsec::8.5.5::ent::3,stage2,is a type of,0.7935661196708679,8,horizontal,entity_related,8.5.3,8.5.5,FCA,FCA,Long Short-Term Memory,LSTM
+FCA::subsec::9.3.1::ent::0,FCA::subsec::9.3.2::ent::0,stage2,is a type of,0.7905797481536865,9,horizontal,entity_related,9.3.1,9.3.2,FCA,FCA,Belief Network,Belief Network
+FCA::subsec::9.5.2::ent::5,FCA::subsec::9.5.3::ent::0,stage2,describes a special case or extension of,0.7958388805389405,9,horizontal,entity_related,9.5.2,9.5.3,FCA,FCA,Recursive Conditioning,Recursive Conditioning
+FCA::subsec::9.6.1::ent::0,FCA::subsec::9.6.2::ent::1,stage2,is a type of,0.7856359720230103,9,horizontal,entity_related,9.6.1,9.6.2,FCA,FCA,Markov Chain,Markov Chain
+FCA::subsec::9.6.4::ent::0,FCA::subsec::9.6.5::ent::2,stage2,is a type of,0.7714061737060547,8,horizontal,entity_related,9.6.4,9.6.5,FCA,FCA,Dynamic Belief Network,Dynamic Belief Network
+FCA::subsec::9.7.2::ent::0,FCA::subsec::9.7.7::ent::4,stage2,is a type of,0.817153787612915,8,horizontal,entity_related,9.7.2,9.7.7,FCA,FCA,Belief Network,Belief Network
+FCA::subsec::9.7.2::ent::0,FCA::subsec::9.7.4::ent::2,stage2,is a variant of,0.8138813495635987,8,horizontal,entity_related,9.7.2,9.7.4,FCA,FCA,Belief Network,Belief Network
+FCA::subsec::9.7.3::ent::0,FCA::subsec::9.7.4::ent::1,stage2,is a variant of,0.80178884267807,8,horizontal,entity_related,9.7.3,9.7.4,FCA,FCA,Rejection Sampling,Rejection Sampling
+FCA::subsec::9.7.3::ent::2,FCA::subsec::9.7.3::ent::3,stage1,dependent probabilities,2.1530646681785583,9,horizontal,entity_related,9.7.3,9.7.3,FCA,FCA,P(h),P(e)
+FCA::subsec::9.7.6::ent::1,FCA::subsec::9.7.6::ent::2,stage1,measured by,2.121031618118286,8,horizontal,entity_related,9.7.6,9.7.6,FCA,FCA,Particles,Weight
+PML::subsec::1.3.4::ent::0,PML::subsec::1.3.4::ent::4,stage1,evaluated by,2.1232396841049193,9,horizontal,entity_related,1.3.4,1.3.4,PML,PML,Unsupervised Learning,Data Samples
+PML::subsec::1.3.4::ent::2,PML::subsec::1.3.4::ent::4,stage1,is a type of,2.12431024312973,8,horizontal,entity_related,1.3.4,1.3.4,PML,PML,Test Examples,Data Samples
+PML::subsec::1.5.2::ent::0,PML::subsec::1.5.4::ent::2,stage2,is very similar,0.8572810649871826,8,horizontal,entity_related,1.5.2,1.5.4,PML,PML,Natural Language Processing,Natural Language Processing (NLP)
+PML::subsec::10.2.1::ent::1,PML::subsec::10.2.1::ent::2,stage1,used in the decision process,2.1336342096328735,9,horizontal,entity_related,10.2.1,10.2.1,PML,PML,Sigmoid Function,Decision Function
+PML::subsec::10.2.4::ent::0,PML::subsec::10.2.5::ent::2,stage2,same concept,0.824148166179657,9,horizontal,entity_related,10.2.4,10.2.5,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent (SGD)
+PML::subsec::10.3.2::ent::1,PML::subsec::10.3.5::ent::2,stage2,is a measure of,0.7691423177719117,8,horizontal,entity_related,10.3.2,10.3.5,PML,PML,Negative Log Likelihood,Negative Log-Likelihood (NLL)
+PML::subsec::10.3.5::ent::0,PML::subsec::10.3.5::ent::5,stage1,explains,2.1325096130371093,8,horizontal,entity_related,10.3.5,10.3.5,PML,PML,Multi-class logistic regression,Ex.18.3
+PML::subsec::10.3.5::ent::1,PML::subsec::10.3.5::ent::5,stage1,describes,2.139260482788086,9,horizontal,entity_related,10.3.5,10.3.5,PML,PML,ℓ regularization,Ex.18.3
+PML::subsec::11.2.1::ent::1,PML::subsec::11.2.2::ent::5,stage2,is a type of,0.8168213725090027,8,horizontal,entity_related,11.2.1,11.2.2,PML,PML,Weights,Weights
+PML::subsec::11.2.1::ent::2,PML::subsec::11.2.3::ent::2,stage2,has same meaning as,0.8265720248222351,9,horizontal,entity_related,11.2.1,11.2.3,PML,PML,Offset,Offset (w)
+PML::subsec::11.2.2::ent::1,PML::subsec::11.2.4::ent::2,stage2,is a measure of,0.8506067276000977,9,horizontal,entity_related,11.2.2,11.2.4,PML,PML,Residual Sum of Squares,Residual Sum of Squares (RSS)
+PML::subsec::11.2.2::ent::4,PML::subsec::11.2.3::ent::1,stage2,is a type of,0.7846998453140259,9,horizontal,entity_related,11.2.2,11.2.3,PML,PML,Design Matrix,Design Matrix (X)
+PML::subsec::11.3.1::ent::7,PML::subsec::11.3.2::ent::3,stage2,denotes same concept,0.7696221828460694,8,horizontal,entity_related,11.3.1,11.3.2,PML,PML,Regularization parameter λ,Regularization Parameter (λ)
+PML::subsec::11.4.1::ent::2,PML::subsec::11.4.8::ent::1,stage2,is a type of,0.7796420931816102,9,horizontal,entity_related,11.4.1,11.4.8,PML,PML,Lasso,Lasso Regression
+PML::subsec::11.4.1::ent::3,PML::subsec::11.4.3::ent::2,stage2,is a type of,0.7806935906410217,8,horizontal,entity_related,11.4.1,11.4.3,PML,PML,ℓ1 Norm,ℓ1 term
+PML::subsec::11.4.2::ent::0,PML::subsec::11.4.2::ent::1,stage1,same as,2.1790513038635253,9,horizontal,entity_related,11.4.2,11.4.2,PML,PML,ℓ Regularization,ℓ Regularization
+PML::subsec::11.4.2::ent::0,PML::subsec::11.4.2::ent::5,stage1,is a key aspect of,2.150385355949402,9,horizontal,entity_related,11.4.2,11.4.2,PML,PML,ℓ Regularization,Geometric Property
+PML::subsec::11.4.2::ent::1,PML::subsec::11.4.2::ent::3,stage1,characterized by,2.149665057659149,10,horizontal,entity_related,11.4.2,11.4.2,PML,PML,ℓ Regularization,Sparse Solutions
+PML::subsec::11.4.2::ent::1,PML::subsec::11.4.2::ent::2,stage1,is related to,2.1347721815109253,9,horizontal,entity_related,11.4.2,11.4.2,PML,PML,ℓ Regularization,Objective Function
+PML::subsec::11.4.2::ent::1,PML::subsec::11.4.6::ent::1,stage2,is a type of,0.7732519626617431,8,horizontal,entity_related,11.4.2,11.4.6,PML,PML,ℓ Regularization,ℓ Regularization
+PML::subsec::11.4.2::ent::3,PML::subsec::11.4.2::ent::5,stage1,has,2.1222236275672914,8,horizontal,entity_related,11.4.2,11.4.2,PML,PML,Sparse Solutions,Geometric Property
+PML::subsec::11.5.1::ent::1,PML::subsec::11.5.2::ent::5,stage2,defined by,0.7977727890014649,9,horizontal,entity_related,11.5.1,11.5.2,PML,PML,Cubic Spline,Knots
+PML::subsec::11.5.1::ent::2,PML::subsec::11.5.2::ent::1,stage2,is a type of,0.7900609374046326,8,horizontal,entity_related,11.5.1,11.5.2,PML,PML,Design Matrix,Design Matrix
+PML::subsec::11.5.1::ent::3,PML::subsec::11.5.2::ent::5,stage2,is a type of,0.7919767141342163,9,horizontal,entity_related,11.5.1,11.5.2,PML,PML,Knot,Knots
+PML::subsec::11.5.1::ent::3,PML::subsec::11.5.3::ent::1,stage2,is a type of,0.7750348448753357,8,horizontal,entity_related,11.5.1,11.5.3,PML,PML,Knot,Knot
+PML::subsec::11.5.2::ent::5,PML::subsec::11.5.3::ent::1,stage2,is a type of,0.8122258186340332,8,horizontal,entity_related,11.5.2,11.5.3,PML,PML,Knots,Knot
+PML::subsec::11.5.3::ent::4,PML::subsec::11.5.4::ent::1,stage2,is a type of,0.8176224231719971,8,horizontal,entity_related,11.5.3,11.5.4,PML,PML,Regression Spline,Spline Regression
+PML::subsec::11.6.1::ent::3,PML::subsec::11.6.2::ent::1,stage2,is a type of,0.7984816074371338,8,horizontal,entity_related,11.6.1,11.6.2,PML,PML,Robust Regression,Robust regression
+PML::subsec::11.6.2::ent::2,PML::subsec::11.6.3::ent::4,stage2,same concept,0.807715630531311,9,horizontal,entity_related,11.6.2,11.6.3,PML,PML,Stochastic Gradient Descent (SGD),Stochastic Gradient Descent
+PML::subsec::11.7.1::ent::2,PML::subsec::11.7.2::ent::3,stage2,related to,0.7773712992668151,8,horizontal,entity_related,11.7.1,11.7.2,PML,PML,Mean,Posterior Mean
+PML::subsec::11.7.2::ent::0,PML::subsec::11.7.3::ent::6,stage2,is a type of,0.7852696895599365,8,horizontal,entity_related,11.7.2,11.7.3,PML,PML,Posterior Distribution,Posterior Distribution
+PML::subsec::11.7.2::ent::1,PML::subsec::11.7.2::ent::5,stage1,is a special case of,2.165840280056,8,horizontal,entity_related,11.7.2,11.7.2,PML,PML,Bayes' Rule,Bayes' Rule for Gaussians
+PML::subsec::11.7.4::ent::1,PML::subsec::11.7.4::ent::2,stage1,is a type of,2.1370221614837646,8,horizontal,entity_related,11.7.4,11.7.4,PML,PML,Model Parameters,Posterior Distribution of Model Parameters
+PML::subsec::11.7.4::ent::2,PML::subsec::11.7.4::ent::3,stage1,is used in,2.1311939001083373,9,horizontal,entity_related,11.7.4,11.7.4,PML,PML,Posterior Distribution of Model Parameters,Equation (11.123)
+PML::subsec::11.7.7::ent::1,PML::subsec::11.7.7::ent::3,stage1,is a key component of,2.127801549434662,9,horizontal,entity_related,11.7.7,11.7.7,PML,PML,Gaussian Prior,Sparse Bayesian Learning
+PML::subsec::12.2.2::ent::1,PML::subsec::12.2.3::ent::2,stage2,is a type of,0.7872901797294617,7,horizontal,entity_related,12.2.2,12.2.3,PML,PML,Generalized Linear Models (GLMs),Generalized Linear Model (GLM)
+PML::subsec::13.2.1::ent::1,PML::subsec::13.2.1::ent::2,stage1,is a type of,2.126973569393158,9,horizontal,entity_related,13.2.1,13.2.1,PML,PML,Perceptron,Multilayer Perceptron (MLP)
+PML::subsec::13.2.1::ent::2,PML::subsec::13.2.4::ent::0,stage2,same concept with minor variation,0.8039199113845825,8,horizontal,entity_related,13.2.1,13.2.4,PML,PML,Multilayer Perceptron (MLP),Multilayer Perceptron
+PML::subsec::13.2.1::ent::2,PML::subsec::13.2.3::ent::0,stage2,same concept,0.8012885928153992,9,horizontal,entity_related,13.2.1,13.2.3,PML,PML,Multilayer Perceptron (MLP),Multilayer Perceptron
+PML::subsec::13.2.1::ent::2,PML::subsec::13.2.5::ent::0,stage2,same concept,0.7996657133102417,9,horizontal,entity_related,13.2.1,13.2.5,PML,PML,Multilayer Perceptron (MLP),Multilayer Perceptron (MLP)
+PML::subsec::13.2.1::ent::2,PML::subsec::13.2.2::ent::0,stage2,denoted by the same acronym,0.7791330456733704,8,horizontal,entity_related,13.2.1,13.2.2,PML,PML,Multilayer Perceptron (MLP),Multi-Layer Perceptron
+PML::subsec::13.2.2::ent::0,PML::subsec::13.2.3::ent::0,stage2,is a type of variant,0.8229055166244507,9,horizontal,entity_related,13.2.2,13.2.3,PML,PML,Multi-Layer Perceptron,Multilayer Perceptron
+PML::subsec::13.2.2::ent::0,PML::subsec::13.2.5::ent::0,stage2,same,0.8105499744415283,9,horizontal,entity_related,13.2.2,13.2.5,PML,PML,Multi-Layer Perceptron,Multilayer Perceptron (MLP)
+PML::subsec::13.2.2::ent::0,PML::subsec::13.2.4::ent::0,stage2,is a type of,0.806937575340271,9,horizontal,entity_related,13.2.2,13.2.4,PML,PML,Multi-Layer Perceptron,Multilayer Perceptron
+PML::subsec::13.2.2::ent::2,PML::subsec::13.2.3::ent::0,stage2,uses,0.7707265734672546,9,horizontal,entity_related,13.2.2,13.2.3,PML,PML,Activation Function,Multilayer Perceptron
+PML::subsec::13.2.2::ent::2,PML::subsec::13.2.3::ent::1,stage2,is a type of,0.7683954119682312,9,horizontal,entity_related,13.2.2,13.2.3,PML,PML,Activation Function,Activation Function
+PML::subsec::13.2.3::ent::0,PML::subsec::13.2.5::ent::0,stage2,is a type of,0.8363998174667359,10,horizontal,entity_related,13.2.3,13.2.5,PML,PML,Multilayer Perceptron,Multilayer Perceptron (MLP)
+PML::subsec::13.2.3::ent::0,PML::subsec::13.2.4::ent::0,stage2,is a description of the same concept,0.8132982015609741,9,horizontal,entity_related,13.2.3,13.2.4,PML,PML,Multilayer Perceptron,Multilayer Perceptron
+PML::subsec::13.2.4::ent::0,PML::subsec::13.2.5::ent::0,stage2,is a type of,0.8134095668792725,9,horizontal,entity_related,13.2.4,13.2.5,PML,PML,Multilayer Perceptron,Multilayer Perceptron (MLP)
+PML::subsec::13.3.1::ent::0,PML::subsec::13.3.2::ent::3,stage2,is a type of,0.7719731211662293,9,horizontal,entity_related,13.3.1,13.3.2,PML,PML,Jacobian,Jacobian
+PML::subsec::13.3.2::ent::3,PML::subsec::13.3.3::ent::0,stage2,is a type of,0.7855678081512452,9,horizontal,entity_related,13.3.2,13.3.3,PML,PML,Jacobian,Jacobian Matrix
+PML::subsec::13.4.3::ent::2,PML::subsec::13.4.5::ent::4,stage2,related concept,0.7683880805969239,8,horizontal,entity_related,13.4.3,13.4.5,PML,PML,Gradient,Gradient
+PML::subsec::13.5.3::ent::0,PML::subsec::13.5.3::ent::5,stage1,is a result of,2.13065584897995,9,horizontal,entity_related,13.5.3,13.5.3,PML,PML,Neural Networks,Block Sparse Weight Matrices
+PML::subsec::13.5.7::ent::0,PML::subsec::13.5.7::ent::5,stage1,related to overfitting,2.126611113548279,8,horizontal,entity_related,13.5.7,13.5.7,PML,PML,Over-parameterized models,Overfitting
+PML::subsec::14.2.2::ent::0,PML::subsec::14.2.3::ent::4,stage2,is a type of,0.8063567519187927,8,horizontal,entity_related,14.2.2,14.2.3,PML,PML,Max Pooling,Max Pooling Layer
+PML::subsec::14.3.2::ent::1,PML::subsec::14.3.4::ent::5,stage2,describes,0.787144947052002,8,horizontal,entity_related,14.3.2,14.3.4,PML,PML,ImageNet,ImageNet
+PML::subsec::14.3.2::ent::1,PML::subsec::14.3.4::ent::6,stage2,related competitions,0.774793839454651,9,horizontal,entity_related,14.3.2,14.3.4,PML,PML,ImageNet,2015 ImageNet Classification Challenge
+PML::subsec::14.3.4::ent::0,PML::subsec::14.3.5::ent::1,stage2,similar architecture,0.7922533750534058,8,horizontal,entity_related,14.3.4,14.3.5,PML,PML,ResNet,ResNet
+PML::subsec::14.3.4::ent::1,PML::subsec::14.3.4::ent::7,stage1,described in,2.141571044921875,9,horizontal,entity_related,14.3.4,14.3.4,PML,PML,Residual Block,He+16a
+PML::subsec::14.3.4::ent::1,PML::subsec::14.3.4::ent::6,stage1,won in,2.122738075256348,9,horizontal,entity_related,14.3.4,14.3.4,PML,PML,Residual Block,2015 ImageNet Classification Challenge
+PML::subsec::14.5.2::ent::0,PML::subsec::14.5.3::ent::2,stage2,is a type of,0.8263700008392334,8,horizontal,entity_related,14.5.2,14.5.3,PML,PML,Object Detection,Object Detection
+PML::subsec::14.5.2::ent::1,PML::subsec::14.5.3::ent::6,stage2,is a type of,0.8462130546569825,8,horizontal,entity_related,14.5.2,14.5.3,PML,PML,Bounding Box,Bounding Box
+PML::subsec::14.5.2::ent::2,PML::subsec::14.5.4::ent::6,stage2,is a type of,0.800453782081604,8,horizontal,entity_related,14.5.2,14.5.4,PML,PML,Class Label,Class Label
+PML::subsec::14.5.3::ent::0,PML::subsec::14.5.3::ent::4,stage1,is a type of,2.129506826400757,9,horizontal,entity_related,14.5.3,14.5.3,PML,PML,Instance Segmentation,Object Instance
+PML::subsec::14.5.3::ent::0,PML::subsec::14.5.4::ent::1,stage2,is a type of,0.8401005864143372,8,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Instance Segmentation,Instance Segmentation
+PML::subsec::14.5.3::ent::1,PML::subsec::14.5.4::ent::1,stage2,is a type of,0.79389967918396,8,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Semantic Segmentation,Instance Segmentation
+PML::subsec::14.5.3::ent::1,PML::subsec::14.5.4::ent::0,stage2,is a type of,0.7734068512916565,9,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Semantic Segmentation,Semantic Segmentation
+PML::subsec::14.5.3::ent::4,PML::subsec::14.5.4::ent::1,stage2,is a concept of,0.7904167413711548,8,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Object Instance,Instance Segmentation
+PML::subsec::14.5.3::ent::5,PML::subsec::14.5.4::ent::1,stage2,is a type of,0.7901307106018067,9,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Image,Instance Segmentation
+PML::subsec::14.5.3::ent::7,PML::subsec::14.5.4::ent::1,stage2,is a type of,0.8149410009384156,9,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Label,Instance Segmentation
+PML::subsec::14.5.3::ent::7,PML::subsec::14.5.4::ent::6,stage2,is a type of,0.7843914985656739,8,horizontal,entity_related,14.5.3,14.5.4,PML,PML,Label,Class Label
+PML::subsec::14.6.4::ent::0,PML::subsec::14.6.4::ent::2,stage1,uses,2.1579406023025514,9,horizontal,entity_related,14.6.4,14.6.4,PML,PML,Deep Dream,Image Classifier
+PML::subsec::15.2.2::ent::1,PML::subsec::15.2.2::ent::4,stage1,is a result of,2.1218345284461977,9,horizontal,entity_related,15.2.2,15.2.2,PML,PML,Seq2Vec,Output Vector y
+PML::subsec::15.2.7::ent::0,PML::subsec::15.2.7::ent::3,stage1,is a component of,2.132962441444397,9,horizontal,entity_related,15.2.7,15.2.7,PML,PML,Gated Recurrent Unit,Hidden State
+PML::subsec::15.2.7::ent::3,PML::subsec::15.2.7::ent::4,stage1,causes,2.135105812549591,9,horizontal,entity_related,15.2.7,15.2.7,PML,PML,Hidden State,Vanishing Gradient Problem
+PML::subsec::15.4.1::ent::0,PML::subsec::15.4.1::ent::3,stage1,measured by,2.1224804401397703,9,horizontal,entity_related,15.4.1,15.4.1,PML,PML,Attention,Attention Scores
+PML::subsec::15.4.3::ent::0,PML::subsec::15.4.3::ent::5,stage1,is a component of,2.1289046883583067,9,horizontal,entity_related,15.4.3,15.4.3,PML,PML,Parametric Attention,Keys
+PML::subsec::15.4.4::ent::2,PML::subsec::15.4.4::ent::5,stage1,related component,2.1410867810249328,9,horizontal,entity_related,15.4.4,15.4.4,PML,PML,Attention,Hidden State
+PML::subsec::15.4.4::ent::2,PML::subsec::15.4.4::ent::3,stage1,uses,2.1293196797370912,9,horizontal,entity_related,15.4.4,15.4.4,PML,PML,Attention,Decoder
+PML::subsec::15.5.7::ent::3,PML::subsec::15.5.7::ent::4,stage1,enables,2.132573199272156,8,horizontal,entity_related,15.5.7,15.5.7,PML,PML,Mixture of Experts Regression Module,Sparse Conditional Computation
+PML::subsec::15.6.4::ent::0,PML::subsec::15.6.4::ent::1,stage1,is a type of,2.172980785369873,9,horizontal,entity_related,15.6.4,15.6.4,PML,PML,Attention Matrix,Low-rank Matrix
+PML::subsec::15.6.4::ent::0,PML::subsec::15.6.4::ent::4,stage1,is a component of,2.1302666425704957,9,horizontal,entity_related,15.6.4,15.6.4,PML,PML,Attention Matrix,Vector ϕ(x)
+PML::subsec::15.6.4::ent::1,PML::subsec::15.6.4::ent::4,stage1,is a component of,2.131227445602417,9,horizontal,entity_related,15.6.4,15.6.4,PML,PML,Low-rank Matrix,Vector ϕ(x)
+PML::subsec::15.7.2::ent::0,PML::subsec::15.7.2::ent::1,stage1,is a variant of,2.162832701206207,9,horizontal,entity_related,15.7.2,15.7.2,PML,PML,Generative Pre-training Transformer,GPT-2
+PML::subsec::15.7.2::ent::0,PML::subsec::15.7.2::ent::2,stage1,is a variant,2.1458508491516115,9,horizontal,entity_related,15.7.2,15.7.2,PML,PML,Generative Pre-training Transformer,GPT-3
+PML::subsec::15.7.2::ent::0,PML::subsec::15.7.2::ent::3,stage1,is a variant of,2.132202982902527,9,horizontal,entity_related,15.7.2,15.7.2,PML,PML,Generative Pre-training Transformer,GPT-4
+PML::subsec::15.7.2::ent::0,PML::subsec::15.7.2::ent::4,stage1,is a type of,2.123671305179596,9,horizontal,entity_related,15.7.2,15.7.2,PML,PML,Generative Pre-training Transformer,Large Language Models (LLMs)
+PML::subsec::15.7.2::ent::1,PML::subsec::15.7.2::ent::3,stage1,is a variant of,2.1372498273849487,8,horizontal,entity_related,15.7.2,15.7.2,PML,PML,GPT-2,GPT-4
+PML::subsec::15.7.2::ent::3,PML::subsec::15.7.2::ent::4,stage1,is a type of,2.1343583703041076,9,horizontal,entity_related,15.7.2,15.7.2,PML,PML,GPT-4,Large Language Models (LLMs)
+PML::subsec::16.1.1::ent::0,PML::subsec::16.1.2::ent::0,stage2,is a type of,0.8283637762069702,9,horizontal,entity_related,16.1.1,16.1.2,PML,PML,K-Nearest Neighbors (KNN) Classifier,KNN classifier
+PML::subsec::16.1.1::ent::0,PML::subsec::16.1.2::ent::6,stage2,defined by,0.7837815999984741,9,horizontal,entity_related,16.1.1,16.1.2,PML,PML,K-Nearest Neighbors (KNN) Classifier,Nearest neighbors
+PML::subsec::16.1.2::ent::0,PML::subsec::16.1.3::ent::0,stage2,is a type of,0.7820224642753602,8,horizontal,entity_related,16.1.2,16.1.3,PML,PML,KNN classifier,KNN Classifier
+PML::subsec::16.1.2::ent::1,PML::subsec::16.1.2::ent::6,stage1,affects,2.128411340713501,9,horizontal,entity_related,16.1.2,16.1.2,PML,PML,Curse of dimensionality,Nearest neighbors
+PML::subsec::16.2.2::ent::0,PML::subsec::16.2.2::ent::2,stage1,measured by,2.146538245677948,9,horizontal,entity_related,16.2.2,16.2.2,PML,PML,Deep Metric Learning,Euclidean Similarity
+PML::subsec::16.2.2::ent::0,PML::subsec::16.2.3::ent::1,stage2,alternative to,0.78754141330719,8,horizontal,entity_related,16.2.2,16.2.3,PML,PML,Deep Metric Learning,Deep Metric Learning
+PML::subsec::16.2.2::ent::3,PML::subsec::16.2.3::ent::1,stage2,depends on,0.7855700254440308,8,horizontal,entity_related,16.2.2,16.2.3,PML,PML,Labeled Datasets,Deep Metric Learning
+PML::subsec::16.3.3::ent::0,PML::subsec::16.3.5::ent::1,stage2,is a type of,0.8267900705337524,8,horizontal,entity_related,16.3.3,16.3.5,PML,PML,Kernel Density Estimation (KDE),Kernel density estimate (KDE)
+PML::subsec::17.1.2::ent::5,PML::subsec::17.1.2::ent::6,stage1,is a type of,2.13723806142807,8,horizontal,entity_related,17.1.2,17.1.2,PML,PML,Sigma (σ),Sigma Matrix (Σ)
+PML::subsec::17.2.6::ent::0,PML::subsec::17.2.6::ent::9,stage1,is a type of,2.1947552084922792,9,horizontal,entity_related,17.2.6,17.2.6,PML,PML,Gaussian Process Regression,Gaussian Process
+PML::subsec::17.2.6::ent::2,PML::subsec::17.2.6::ent::7,stage1,is a type of,2.1312100648880006,8,horizontal,entity_related,17.2.6,17.2.6,PML,PML,Marginal Likelihood,Marginal Likelihood Expression
+PML::subsec::17.2.6::ent::6,PML::subsec::17.2.6::ent::7,stage1,used in,2.124473285675049,8,horizontal,entity_related,17.2.6,17.2.6,PML,PML,Kernel,Marginal Likelihood Expression
+PML::subsec::17.3.2::ent::0,PML::subsec::17.3.2::ent::2,stage1,is related to,2.143612492084503,9,horizontal,entity_related,17.3.2,17.3.2,PML,PML,Convex Optimization,Primal Problem
+PML::subsec::17.3.8::ent::0,PML::subsec::17.3.8::ent::2,stage1,used for,2.1758434891700746,9,horizontal,entity_related,17.3.8,17.3.8,PML,PML,Support Vector Machines,Cross-validation
+PML::subsec::17.3.8::ent::0,PML::subsec::17.3.8::ent::1,stage1,is related to,2.170422387123108,9,horizontal,entity_related,17.3.8,17.3.8,PML,PML,Support Vector Machines,Regularizer C
+PML::subsec::17.3.9::ent::3,PML::subsec::17.3.9::ent::4,stage1,related in equation,2.160402011871338,9,horizontal,entity_related,17.3.9,17.3.9,PML,PML,Kernel Matrix,Regularization Parameter
+PML::subsec::17.3.10::ent::0,PML::subsec::17.3.10::ent::2,stage1,is a component of,2.120261716842651,9,horizontal,entity_related,17.3.10,17.3.10,PML,PML,Support Vector Machine (SVM),Quadratic Loss Function
+PML::subsec::17.3.10::ent::3,PML::subsec::17.3.9::ent::1,stage2,is a variant of,0.7874143838882446,9,horizontal,entity_related,17.3.10,17.3.9,PML,PML,Kernel Trick,Kernel Trick
+PML::subsec::17.3.10::ent::4,PML::subsec::17.3.9::ent::1,stage2,uses,0.7743381857872009,9,horizontal,entity_related,17.3.10,17.3.9,PML,PML,Kernel Ridge Regression,Kernel Trick
+PML::subsec::17.4.2::ent::1,PML::subsec::17.4.2::ent::5,stage1,is a type of,2.191657614707947,9,horizontal,entity_related,17.4.2,17.4.2,PML,PML,L2VM,RBF Kernel
+PML::subsec::17.4.2::ent::2,PML::subsec::17.4.2::ent::5,stage1,is a type of,2.192102789878845,9,horizontal,entity_related,17.4.2,17.4.2,PML,PML,L1VM,RBF Kernel
+PML::subsec::18.1.2::ent::2,PML::subsec::18.1.2::ent::4,stage1,related in decision for node splitting,2.144290840625763,8,horizontal,entity_related,18.1.2,18.1.2,PML,PML,Node,Threshold
+PML::subsec::18.2.2::ent::0,PML::subsec::18.2.2::ent::1,stage1,is a type of,2.138377285003662,8,horizontal,entity_related,18.2.2,18.2.2,PML,PML,Ensemble,Bayes Model Averaging (BMA)
+PML::subsec::18.2.2::ent::0,PML::subsec::18.2.2::ent::6,stage1,is a type of,2.1318189978599547,9,horizontal,entity_related,18.2.2,18.2.2,PML,PML,Ensemble,Ensembling
+PML::subsec::18.5.4::ent::4,PML::subsec::18.5.4::ent::5,stage1,has solution,2.165978789329529,8,horizontal,entity_related,18.5.4,18.5.4,PML,PML,Weak Learner,Weighted Least Squares Problem
+PML::subsec::19.1.2::ent::3,PML::subsec::19.1.2::ent::4,stage1,preserves,2.1811455368995665,8,horizontal,entity_related,19.1.2,19.1.2,PML,PML,Training Points,Label
+PML::subsec::19.2.1::ent::0,PML::subsec::19.2.1::ent::2,stage1,is a type of,2.152341830730438,8,horizontal,entity_related,19.2.1,19.2.1,PML,PML,Pre-trained Classifier,ImageNet Labels
+PML::subsec::19.3.1::ent::3,PML::subsec::19.3.1::ent::5,stage1,similar training approach,2.122249448299408,9,horizontal,entity_related,19.3.1,19.3.1,PML,PML,Batch,Online
+PML::subsec::19.3.5::ent::1,PML::subsec::19.3.5::ent::2,stage1,part of,2.1264239311218263,8,horizontal,entity_related,19.3.5,19.3.5,PML,PML,Datapoint,Model
+PML::subsec::19.3.5::ent::3,PML::subsec::19.3.5::ent::4,stage1,related to,2.181005597114563,8,horizontal,entity_related,19.3.5,19.3.5,PML,PML,Semi-supervised Learning,Unlabeled Data
+PML::subsec::19.3.6::ent::1,PML::subsec::19.3.6::ent::2,stage1,complementary components,2.1331971168518065,9,horizontal,entity_related,19.3.6,19.3.6,PML,PML,Encoder,Decoder
+PML::subsec::19.5.1::ent::1,PML::subsec::19.5.1::ent::6,stage1,has as component,2.1469132542610168,10,horizontal,entity_related,19.5.1,19.5.1,PML,PML,Hierarchical Bayesian model,Task parameters
+PML::subsec::2.1.1::ent::5,PML::subsec::2.1.1::ent::6,stage1,is a type of,2.154318332672119,9,horizontal,entity_related,2.1.1,2.1.1,PML,PML,One-off Events,Bayesian Interpretation
+PML::subsec::2.2.5::ent::2,PML::subsec::2.6.2::ent::5,stage2,identical,0.8000000715255737,10,horizontal,entity_related,2.2.5,2.6.2,PML,PML,Standard Deviation,Standard Deviation
+PML::subsec::2.5.1::ent::0,PML::subsec::2.5.2::ent::2,stage2,is a type of,0.7780671715736389,9,horizontal,entity_related,2.5.1,2.5.2,PML,PML,Categorical Distribution,Categorical distribution
+PML::subsec::2.6.1::ent::0,PML::subsec::2.6.2::ent::1,stage2,is used to derive,0.8132440924644471,8,horizontal,entity_related,2.6.1,2.6.2,PML,PML,Cumulative Distribution Function,Cumulative Distribution Function
+PML::subsec::2.6.1::ent::1,PML::subsec::2.6.2::ent::2,stage2,is a variant of,0.7762953042984009,9,horizontal,entity_related,2.6.1,2.6.2,PML,PML,Gaussian Distribution,Gaussian Distribution
+PML::subsec::2.6.2::ent::0,PML::subsec::2.6.6::ent::2,stage2,is a type of,0.8022221088409424,9,horizontal,entity_related,2.6.2,2.6.6,PML,PML,Probability Density Function,Probability density function (PDF)
+PML::subsec::2.6.3::ent::4,PML::subsec::2.6.6::ent::7,stage2,is a type of,0.841713559627533,9,horizontal,entity_related,2.6.3,2.6.6,PML,PML,Variance,Variance (σ^2)
+PML::subsec::2.6.3::ent::4,PML::subsec::2.6.5::ent::2,stage2,same concept,0.7824375629425049,9,horizontal,entity_related,2.6.3,2.6.5,PML,PML,Variance,Variance
+PML::subsec::2.6.4::ent::1,PML::subsec::2.6.4::ent::2,stage1,related parameter,2.146043610572815,8,horizontal,entity_related,2.6.4,2.6.4,PML,PML,Mean,Variance
+PML::subsec::2.7.1::ent::3,PML::subsec::2.7.1::ent::4,stage1,located in,2.180101048946381,9,horizontal,entity_related,2.7.1,2.7.1,PML,PML,Guinness brewery,Dublin
+PML::subsec::2.7.1::ent::3,PML::subsec::2.7.1::ent::5,stage1,located in,2.1764080047607424,8,horizontal,entity_related,2.7.1,2.7.1,PML,PML,Guinness brewery,Ireland
+PML::subsec::2.7.1::ent::4,PML::subsec::2.7.1::ent::5,stage1,located in,2.193268120288849,10,horizontal,entity_related,2.7.1,2.7.1,PML,PML,Dublin,Ireland
+PML::subsec::2.8.2::ent::1,PML::subsec::2.8.5::ent::1,stage2,same concept,0.7976203680038452,9,horizontal,entity_related,2.8.2,2.8.5,PML,PML,Probability Density Function (PDF),Probability Density Function (pdf)
+PML::subsec::2.8.3::ent::0,PML::subsec::2.8.3::ent::4,stage1,related to,2.150582766532898,8,horizontal,entity_related,2.8.3,2.8.3,PML,PML,Probability Density Function,Derivative
+PML::subsec::2.8.3::ent::0,PML::subsec::2.8.3::ent::3,stage1,is a type of,2.1412153840065002,9,horizontal,entity_related,2.8.3,2.8.3,PML,PML,Probability Density Function,Inverse Function
+PML::subsec::2.8.3::ent::2,PML::subsec::2.8.3::ent::4,stage1,depends on,2.174315667152405,8,horizontal,entity_related,2.8.3,2.8.3,PML,PML,Change of Variables Formula,Derivative
+PML::subsec::2.8.3::ent::2,PML::subsec::2.8.3::ent::3,stage1,is a consequence of,2.1606741666793825,9,horizontal,entity_related,2.8.3,2.8.3,PML,PML,Change of Variables Formula,Inverse Function
+PML::subsec::2.8.6::ent::4,PML::subsec::2.8.6::ent::5,stage1,is a type of,2.179522621631622,9,horizontal,entity_related,2.8.6,2.8.6,PML,PML,Probability Theory,Machine Learning
+PML::subsec::20.1.2::ent::2,PML::subsec::20.1.2::ent::3,stage1,measured by,2.1501493215560914,8,horizontal,entity_related,20.1.2,20.1.2,PML,PML,Eigenvectors,Eigenvalues
+PML::subsec::20.1.2::ent::4,PML::subsec::20.1.4::ent::2,stage2,measured by,0.8255797505378724,8,horizontal,entity_related,20.1.2,20.1.4,PML,PML,Reconstruction Error,Reconstruction Error
+PML::subsec::20.2.1::ent::1,PML::subsec::20.2.1::ent::2,stage1,is a type of,2.177592468261719,9,horizontal,entity_related,20.2.1,20.2.1,PML,PML,Latent Variable,Visible Variable
+PML::subsec::20.2.1::ent::3,PML::subsec::20.2.1::ent::4,stage1,is a type of,2.1472508907318115,9,horizontal,entity_related,20.2.1,20.2.1,PML,PML,Factor Loading Matrix,Diagonal Covariance Matrix
+PML::subsec::20.2.3::ent::3,PML::subsec::20.2.3::ent::4,stage1,collaborated on,2.162708210945129,8,horizontal,entity_related,20.2.3,20.2.3,PML,PML,Rubin and Thayer,Ghahramani and Hinton
+PML::subsec::20.2.4::ent::2,PML::subsec::20.2.4::ent::4,stage1,is a type of,2.15786052942276,8,horizontal,entity_related,20.2.4,20.2.4,PML,PML,Covariance of Observed Data,Observation Covariance
+PML::subsec::20.2.6::ent::2,PML::subsec::20.2.6::ent::4,stage1,part of,2.1672595620155333,9,horizontal,entity_related,20.2.6,20.2.6,PML,PML,Latent Indicator,Subspace
+PML::subsec::20.3.2::ent::1,PML::subsec::20.3.3::ent::1,stage2,is a type of,0.8868598222732544,9,horizontal,entity_related,20.3.2,20.3.3,PML,PML,Autoencoder,Autoencoder
+PML::subsec::20.3.2::ent::1,PML::subsec::20.3.5::ent::1,stage2,is a type of,0.7955860376358033,8,horizontal,entity_related,20.3.2,20.3.5,PML,PML,Autoencoder,Autoencoder
+PML::subsec::20.3.3::ent::1,PML::subsec::20.3.5::ent::1,stage2,is a variant of,0.7999871492385864,9,horizontal,entity_related,20.3.3,20.3.5,PML,PML,Autoencoder,Autoencoder
+PML::subsec::20.4.3::ent::5,PML::subsec::20.4.3::ent::6,stage1,is a type of,2.180414545536041,8,horizontal,entity_related,20.4.3,20.4.3,PML,PML,Convex Methods,Non-Convex Methods
+PML::subsec::20.4.5::ent::1,PML::subsec::20.4.5::ent::6,stage1,part of,2.177060031890869,9,horizontal,entity_related,20.4.5,20.4.5,PML,PML,K-nearest neighbor graph,Datapoints
+PML::subsec::20.4.7::ent::1,PML::subsec::20.4.7::ent::3,stage1,output of,2.174154269695282,9,horizontal,entity_related,20.4.7,20.4.7,PML,PML,Kernel Matrix,kPCA
+PML::subsec::20.4.7::ent::2,PML::subsec::20.4.7::ent::3,stage1,used in,2.1844523787498473,9,horizontal,entity_related,20.4.7,20.4.7,PML,PML,Kernel,kPCA
+PML::subsec::20.4.8::ent::1,PML::subsec::20.4.8::ent::2,stage1,is a type of,2.1898229837417604,8,horizontal,entity_related,20.4.8,20.4.8,PML,PML,PCA,kPCA
+PML::subsec::20.4.8::ent::1,PML::subsec::20.4.8::ent::3,stage1,is a type of,2.1874106407165526,8,horizontal,entity_related,20.4.8,20.4.8,PML,PML,PCA,Isomap
+PML::subsec::20.4.8::ent::2,PML::subsec::20.4.8::ent::3,stage1,are types of,2.1858010292053223,8,horizontal,entity_related,20.4.8,20.4.8,PML,PML,kPCA,Isomap
+PML::subsec::20.5.1::ent::0,PML::subsec::20.5.1::ent::2,stage1,is a component of,2.1501066207885744,9,horizontal,entity_related,20.5.1,20.5.1,PML,PML,Latent Semantic Analysis,Term-Frequency Count Matrix
+PML::subsec::20.5.1::ent::1,PML::subsec::20.5.1::ent::2,stage1,is a component of,2.1914913177490236,9,horizontal,entity_related,20.5.1,20.5.1,PML,PML,Singular Value Decomposition,Term-Frequency Count Matrix
+PML::subsec::20.5.1::ent::1,PML::subsec::20.5.1::ent::4,stage1,is a method for,2.1814920783042906,9,horizontal,entity_related,20.5.1,20.5.1,PML,PML,Singular Value Decomposition,Word Embeddings
+PML::subsec::20.5.1::ent::2,PML::subsec::20.5.1::ent::4,stage1,is a type of,2.180614137649536,9,horizontal,entity_related,20.5.1,20.5.1,PML,PML,Term-Frequency Count Matrix,Word Embeddings
+PML::subsec::21.1.1::ent::3,PML::subsec::21.1.1::ent::4,stage1,measures,2.172710132598877,9,horizontal,entity_related,21.1.1,21.1.1,PML,PML,External Validation,Cluster Quality
+PML::subsec::21.2.1::ent::0,PML::subsec::21.2.1::ent::2,stage1,part of,2.1603315591812136,8,horizontal,entity_related,21.2.1,21.2.1,PML,PML,Agglomerative Clustering,Objects
+PML::subsec::21.2.1::ent::1,PML::subsec::21.2.1::ent::3,stage1,is a type of,2.1373297572135925,9,horizontal,entity_related,21.2.1,21.2.1,PML,PML,Groups,Similarity
+PML::subsec::21.2.2::ent::1,PML::subsec::21.2.2::ent::5,stage1,is a type of,2.1543763041496278,9,horizontal,entity_related,21.2.2,21.2.2,PML,PML,Hierarchical Agglomerative Clustering (HAC),Average linkage
+PML::subsec::21.2.2::ent::1,PML::subsec::21.2.3::ent::0,stage2,is a variant of,0.8513943672180176,8,horizontal,entity_related,21.2.2,21.2.3,PML,PML,Hierarchical Agglomerative Clustering (HAC),Hierarchical Agglomerative Clustering (HAC)
+PML::subsec::21.3.1::ent::0,PML::subsec::21.3.7::ent::0,stage2,is a variant of,0.7908581256866456,9,horizontal,entity_related,21.3.1,21.3.7,PML,PML,K-Means Algorithm,K-means algorithm
+PML::subsec::21.3.1::ent::1,PML::subsec::21.3.7::ent::3,stage2,part of,0.7828180432319641,8,horizontal,entity_related,21.3.1,21.3.7,PML,PML,Cluster Center,Cluster centers
+PML::subsec::21.3.2::ent::0,PML::subsec::21.3.5::ent::2,stage2,variant of,0.7729273080825806,8,horizontal,entity_related,21.3.2,21.3.5,PML,PML,K-means clustering,K-means clustering
+PML::subsec::21.3.4::ent::3,PML::subsec::21.3.4::ent::4,stage1,is a type of,2.1844013810157774,8,horizontal,entity_related,21.3.4,21.3.4,PML,PML,Reconstruction Error,Optimal Solution
+PML::subsec::21.3.5::ent::2,PML::subsec::21.3.7::ent::0,stage2,is a variant of,0.7704824924468994,9,horizontal,entity_related,21.3.5,21.3.7,PML,PML,K-means clustering,K-means algorithm
+PML::subsec::21.3.7::ent::3,PML::subsec::21.3.7::ent::4,stage1,part of,2.1754321098327636,8,horizontal,entity_related,21.3.7,21.3.7,PML,PML,Cluster centers,Data points
+PML::subsec::21.5.2::ent::3,PML::subsec::21.5.2::ent::4,stage1,is a type of,2.175964331626892,9,horizontal,entity_related,21.5.2,21.5.2,PML,PML,Weight Matrix,Diagonal Matrix
+PML::subsec::21.5.2::ent::3,PML::subsec::21.5.2::ent::5,stage1,is a component of,2.145911252498627,9,horizontal,entity_related,21.5.2,21.5.2,PML,PML,Weight Matrix,Node Degrees
+PML::subsec::21.5.2::ent::4,PML::subsec::21.5.2::ent::5,stage1,part of,2.156561589241028,9,horizontal,entity_related,21.5.2,21.5.2,PML,PML,Diagonal Matrix,Node Degrees
+PML::subsec::21.5.4::ent::5,PML::subsec::21.5.4::ent::6,stage1,is a type of,2.177719068527222,9,horizontal,entity_related,21.5.4,21.5.4,PML,PML,Eigenvalues,Eigenvectors
+PML::subsec::22.1.1::ent::4,PML::subsec::22.1.1::ent::5,stage1,related to the same entity,2.170063042640686,8,horizontal,entity_related,22.1.1,22.1.1,PML,PML,Movie,User
+PML::subsec::22.1.2::ent::1,PML::subsec::22.1.2::ent::2,stage1,interacts with,2.136167573928833,9,horizontal,entity_related,22.1.2,22.1.2,PML,PML,User,Item
+PML::subsec::22.1.4::ent::0,PML::subsec::22.1.4::ent::2,stage1,is a type of,2.1888546347618103,9,horizontal,entity_related,22.1.4,22.1.4,PML,PML,Autoencoder,Matrix Factorization
+PML::subsec::22.1.4::ent::3,PML::subsec::22.1.4::ent::4,stage1,is related to,2.137326788902283,8,horizontal,entity_related,22.1.4,22.1.4,PML,PML,MovieLens,Netflix
+PML::subsec::22.2.1::ent::2,PML::subsec::22.2.1::ent::3,stage1,is a type of,2.155247664451599,9,horizontal,entity_related,22.2.1,22.2.1,PML,PML,Gaussian Prior,Ranking Loss
+PML::subsec::22.2.2::ent::1,PML::subsec::22.2.2::ent::4,stage1,correlated with,2.1819724082946776,8,horizontal,entity_related,22.2.2,22.2.2,PML,PML,Weight Matrix,Input Vector
+PML::subsec::22.2.2::ent::3,PML::subsec::22.2.2::ent::5,stage1,is a type of,2.125577461719513,9,horizontal,entity_related,22.2.2,22.2.2,PML,PML,Global Offset,Matrix Factorization
+PML::subsec::22.2.3::ent::3,PML::subsec::22.2.3::ent::4,stage1,is a type of,2.180098330974579,8,horizontal,entity_related,22.2.3,22.2.3,PML,PML,User Embedding Vectors,Item Embedding Vectors
+PML::subsec::23.3.3::ent::1,PML::subsec::23.3.3::ent::4,stage1,is a type of,2.182298815250397,8,horizontal,entity_related,23.3.3,23.3.3,PML,PML,Hyperbolic geometry,Euclidean methods
+PML::subsec::23.3.4::ent::0,PML::subsec::23.3.4::ent::4,stage1,is a type of,2.1922823190689087,9,horizontal,entity_related,23.3.4,23.3.4,PML,PML,Matrix Factorization,Similarity Matrix
+PML::subsec::23.3.5::ent::1,PML::subsec::23.3.5::ent::2,stage1,inspired by,2.1777501821517946,8,horizontal,entity_related,23.3.5,23.3.5,PML,PML,Graph embedding model,Natural language processing research
+PML::subsec::23.3.6::ent::3,PML::subsec::23.3.6::ent::5,stage1,is a type of,2.1817885875701903,8,horizontal,entity_related,23.3.6,23.3.6,PML,PML,Laplacian Eigenmaps,Label Distribution
+PML::subsec::23.4.1::ent::2,PML::subsec::23.4.1::ent::3,stage1,co-authored,2.188239336013794,9,horizontal,entity_related,23.4.1,23.4.1,PML,PML,Scarselli et al.,Li et al.
+PML::subsec::23.4.3::ent::1,PML::subsec::23.4.3::ent::2,stage1,is a type of,2.167144763469696,10,horizontal,entity_related,23.4.3,23.4.3,PML,PML,GraphSAGE,Node Embeddings
+PML::subsec::23.4.3::ent::3,PML::subsec::23.4.3::ent::4,stage1,is a type of,2.1590079069137573,8,horizontal,entity_related,23.4.3,23.4.3,PML,PML,CNNs,Graph Topology
+PML::subsec::23.4.4::ent::3,PML::subsec::23.4.4::ent::4,stage1,is a type of,2.1203744053840636,9,horizontal,entity_related,23.4.4,23.4.4,PML,PML,Hyperbolic Graph Convolution Networks (HGCN),Hyperbolic Graph Neural Networks (HGNN)
+PML::subsec::23.5.1::ent::0,PML::subsec::23.5.2::ent::0,stage2,same topic,0.9,8,horizontal,entity_related,23.5.1,23.5.2,PML,PML,Graph Neural Networks,Graph Neural Networks
+PML::subsec::23.5.1::ent::4,PML::subsec::23.5.1::ent::7,stage1,preserves,2.128707778453827,9,horizontal,entity_related,23.5.1,23.5.1,PML,PML,Auto-Encoders,Node Proximity
+PML::subsec::23.5.2::ent::4,PML::subsec::23.5.2::ent::5,stage1,is related to,2.185870122909546,8,horizontal,entity_related,23.5.2,23.5.2,PML,PML,Random Walk Methods,Node Label Information
+PML::subsec::23.6.1::ent::0,PML::subsec::23.6.1::ent::1,stage1,is a type of,2.1862666964530946,9,horizontal,entity_related,23.6.1,23.6.1,PML,PML,Graph,Manifold
+PML::subsec::23.6.1::ent::0,PML::subsec::23.6.1::ent::2,stage1,is a part of,2.183097720146179,9,horizontal,entity_related,23.6.1,23.6.1,PML,PML,Graph,Nodes
+PML::subsec::23.6.1::ent::1,PML::subsec::23.6.1::ent::2,stage1,is a type of,2.1732202529907227,8,horizontal,entity_related,23.6.1,23.6.1,PML,PML,Manifold,Nodes
+PML::subsec::3.1.4::ent::0,PML::subsec::3.1.4::ent::3,stage1,discussed in context of,2.186470079421997,8,horizontal,entity_related,3.1.4,3.1.4,PML,PML,Correlation,Violent crime rates
+PML::subsec::3.1.4::ent::0,PML::subsec::3.1.4::ent::2,stage1,describes,2.185986351966858,8,horizontal,entity_related,3.1.4,3.1.4,PML,PML,Correlation,Ice cream sales
+PML::subsec::3.2.2::ent::2,PML::subsec::3.2.2::ent::5,stage1,is related to,2.1583743333816527,8,horizontal,entity_related,3.2.2,3.2.2,PML,PML,Covariance Matrix,Mean Vector
+PML::subsec::3.2.2::ent::3,PML::subsec::3.2.2::ent::5,stage1,is component of,2.1477201700210573,8,horizontal,entity_related,3.2.2,3.2.2,PML,PML,Inverse Covariance Matrix,Mean Vector
+PML::subsec::3.2.3::ent::2,PML::subsec::3.2.3::ent::3,stage1,is a type of,2.1567920804023744,9,horizontal,entity_related,3.2.3,3.2.3,PML,PML,Covariance Matrix,Joint Gaussian Distribution
+PML::subsec::3.2.3::ent::2,PML::subsec::3.2.3::ent::5,stage1,is a component of,2.1475903511047365,8,horizontal,entity_related,3.2.3,3.2.3,PML,PML,Covariance Matrix,Mean Vector
+PML::subsec::3.2.3::ent::3,PML::subsec::3.2.3::ent::5,stage1,is a component of,2.1572532415390016,8,horizontal,entity_related,3.2.3,3.2.3,PML,PML,Joint Gaussian Distribution,Mean Vector
+PML::subsec::3.3.1::ent::3,PML::subsec::3.3.1::ent::6,stage1,conjugate prior for,2.188330602645874,9,horizontal,entity_related,3.3.1,3.3.1,PML,PML,Gaussian Prior,Gaussian Likelihood
+PML::subsec::3.3.1::ent::4,PML::subsec::3.3.1::ent::6,stage1,is a conjugate prior for,2.159114050865173,9,horizontal,entity_related,3.3.1,3.3.1,PML,PML,Conjugate Prior,Gaussian Likelihood
+PML::subsec::3.3.2::ent::4,PML::subsec::3.3.2::ent::5,stage1,describes,2.1695547819137575,9,horizontal,entity_related,3.3.2,3.3.2,PML,PML,Gaussian Distribution,Equation 3.39
+PML::subsec::3.3.3::ent::0,PML::subsec::3.3.3::ent::3,stage1,is a type of,2.193900442123413,8,horizontal,entity_related,3.3.3,3.3.3,PML,PML,Gaussian Prior,Gaussian
+PML::subsec::3.3.3::ent::3,PML::subsec::3.3.3::ent::7,stage1,is a type of,2.1681463360786437,9,horizontal,entity_related,3.3.3,3.3.3,PML,PML,Gaussian,Mean
+PML::subsec::3.3.3::ent::6,PML::subsec::3.3.3::ent::8,stage1,is a type of,2.1556128025054933,9,horizontal,entity_related,3.3.3,3.3.3,PML,PML,Variance,Standard Deviation
+PML::subsec::3.4.2::ent::2,PML::subsec::3.4.2::ent::4,stage1,has similar meaning,2.1632656812667848,8,horizontal,entity_related,3.4.2,3.4.2,PML,PML,Logistic Function,µ (mu)
+PML::subsec::3.6.1::ent::0,PML::subsec::3.6.2::ent::0,stage2,is a type of,0.8463917970657349,10,horizontal,entity_related,3.6.1,3.6.2,PML,PML,Probabilistic Graphical Model,Probabilistic Graphical Model
+PML::subsec::3.6.1::ent::0,PML::subsec::3.6.2::ent::1,stage2,is a type of,0.8125041961669922,9,horizontal,entity_related,3.6.1,3.6.2,PML,PML,Probabilistic Graphical Model,Joint Probability Distribution
+PML::subsec::3.6.2::ent::2,PML::subsec::3.6.2::ent::3,stage1,is related to,2.173954355716705,8,horizontal,entity_related,3.6.2,3.6.2,PML,PML,Marginalization,Conditioning
+PML::subsec::4.2.1::ent::0,PML::subsec::4.2.5::ent::0,stage2,is defined as,0.782849907875061,8,horizontal,entity_related,4.2.1,4.2.5,PML,PML,Maximum Likelihood Estimator,Maximum Likelihood Estimation
+PML::subsec::4.2.1::ent::0,PML::subsec::4.2.7::ent::3,stage2,is a type of,0.7711513638496399,9,horizontal,entity_related,4.2.1,4.2.7,PML,PML,Maximum Likelihood Estimator,Maximum Likelihood Estimate (MLE)
+PML::subsec::4.2.1::ent::1,PML::subsec::4.2.1::ent::4,stage1,is a type of,2.1801644563674927,9,horizontal,entity_related,4.2.1,4.2.1,PML,PML,Probability Function,θ (Theta)
+PML::subsec::4.2.1::ent::2,PML::subsec::4.2.1::ent::6,stage1,is a result of,2.1733067631721497,9,horizontal,entity_related,4.2.1,4.2.1,PML,PML,Inference,"p(y|x, θˆ)"
+PML::subsec::4.2.1::ent::2,PML::subsec::4.2.1::ent::5,stage1,is a value of,2.155213403701782,9,horizontal,entity_related,4.2.1,4.2.1,PML,PML,Inference,θˆ (Estimated Theta)
+PML::subsec::4.2.1::ent::3,PML::subsec::4.2.1::ent::6,stage1,is a result of,2.1680068254470823,9,horizontal,entity_related,4.2.1,4.2.1,PML,PML,Deep Learning,"p(y|x, θˆ)"
+PML::subsec::4.2.1::ent::3,PML::subsec::4.2.1::ent::5,stage1,estimated by,2.152259182929993,10,horizontal,entity_related,4.2.1,4.2.1,PML,PML,Deep Learning,θˆ (Estimated Theta)
+PML::subsec::4.2.1::ent::5,PML::subsec::4.2.1::ent::6,stage1,part of,2.160525643825531,9,horizontal,entity_related,4.2.1,4.2.1,PML,PML,θˆ (Estimated Theta),"p(y|x, θˆ)"
+PML::subsec::4.2.3::ent::0,PML::subsec::4.2.3::ent::4,stage1,represents,2.171354079246521,9,horizontal,entity_related,4.2.3,4.2.3,PML,PML,Bernoulli Distribution,θ (theta)
+PML::subsec::4.2.3::ent::3,PML::subsec::4.2.3::ent::4,stage1,is a parameter of,2.1640953421592712,9,horizontal,entity_related,4.2.3,4.2.3,PML,PML,Coin Toss,θ (theta)
+PML::subsec::4.2.3::ent::5,PML::subsec::4.2.3::ent::6,stage1,is a part of,2.1973264098167418,8,horizontal,entity_related,4.2.3,4.2.3,PML,PML,N1,N0
+PML::subsec::4.2.4::ent::0,PML::subsec::4.2.4::ent::1,stage1,is a type of,2.1875587701797485,9,horizontal,entity_related,4.2.4,4.2.4,PML,PML,Maximum Likelihood Estimation,Categorical Distribution
+PML::subsec::4.2.4::ent::3,PML::subsec::4.2.4::ent::5,stage1,is a type of,2.1379494190216066,8,horizontal,entity_related,4.2.4,4.2.4,PML,PML,Lagrange Multipliers,θˆ (theta hat)
+PML::subsec::4.2.5::ent::0,PML::subsec::4.2.6::ent::0,stage2,is a type of,0.848775315284729,9,horizontal,entity_related,4.2.5,4.2.6,PML,PML,Maximum Likelihood Estimation,Maximum Likelihood Estimate (MLE)
+PML::subsec::4.2.5::ent::0,PML::subsec::4.2.7::ent::3,stage2,is a type of,0.7696787595748902,9,horizontal,entity_related,4.2.5,4.2.7,PML,PML,Maximum Likelihood Estimation,Maximum Likelihood Estimate (MLE)
+PML::subsec::4.4.2::ent::3,PML::subsec::4.4.2::ent::5,stage1,is a parameter of,2.139748215675354,9,horizontal,entity_related,4.4.2,4.4.2,PML,PML,Exponentially-Weighted Moving Average (EWMA),Beta
+PML::subsec::4.5.2::ent::1,PML::subsec::4.5.2::ent::5,stage1,used in,2.1721072435379027,9,horizontal,entity_related,4.5.2,4.5.2,PML,PML,Inverse Wishart Prior,Multivariate Gaussian
+PML::subsec::4.5.5::ent::2,PML::subsec::4.5.7::ent::3,stage2,is a type of,0.8339491367340088,8,horizontal,entity_related,4.5.5,4.5.7,PML,PML,Training Set,Training Set
+PML::subsec::4.6.4::ent::1,PML::subsec::4.6.4::ent::6,stage1,is a parameter of,2.1861279368400575,9,horizontal,entity_related,4.6.4,4.6.4,PML,PML,Gaussian distribution,Mean
+PML::subsec::4.6.6::ent::0,PML::subsec::4.6.6::ent::3,stage1,is a type of,2.1742725372314453,8,horizontal,entity_related,4.6.6,4.6.6,PML,PML,Posterior Distribution,Posterior Mean
+PML::subsec::4.6.6::ent::0,PML::subsec::4.6.6::ent::4,stage1,is a part of,2.162980329990387,9,horizontal,entity_related,4.6.6,4.6.6,PML,PML,Posterior Distribution,Posterior Mode
+PML::subsec::4.6.6::ent::3,PML::subsec::4.6.6::ent::4,stage1,is a type of,2.1495025157928467,8,horizontal,entity_related,4.6.6,4.6.6,PML,PML,Posterior Mean,Posterior Mode
+PML::subsec::4.7.1::ent::1,PML::subsec::4.7.6::ent::0,stage2,is a type of,0.8229032278060914,8,horizontal,entity_related,4.7.1,4.7.6,PML,PML,Estimator,Estimator
+PML::subsec::4.7.1::ent::4,PML::subsec::4.7.4::ent::2,stage2,same concept,0.7778488039970398,9,horizontal,entity_related,4.7.1,4.7.4,PML,PML,Frequentist Statistics,Frequentist Statistics
+PML::subsec::4.7.3::ent::0,PML::subsec::4.7.3::ent::4,stage1,related concept,2.127951645851135,8,horizontal,entity_related,4.7.3,4.7.3,PML,PML,Bootstrap,Sample size
+PML::subsec::4.7.4::ent::1,PML::subsec::4.7.6::ent::3,stage2,same as,0.789339029788971,9,horizontal,entity_related,4.7.4,4.7.6,PML,PML,Parameter,Parameter
+PML::subsec::4.7.4::ent::4,PML::subsec::4.7.4::ent::5,stage1,both types of,2.177784836292267,9,horizontal,entity_related,4.7.4,4.7.4,PML,PML,Non-Parametric Bootstrap,Parametric Bootstrap
+PML::subsec::5.1.3::ent::1,PML::subsec::5.1.4::ent::3,stage2,is a type of,0.7925918340682984,8,horizontal,entity_related,5.1.3,5.1.4,PML,PML,Threshold,Threshold
+PML::subsec::5.2.4::ent::2,PML::subsec::5.2.4::ent::5,stage1,part of,2.1695151925086975,10,horizontal,entity_related,5.2.4,5.2.4,PML,PML,Model,Prior Distribution
+PML::subsec::5.4.2::ent::3,PML::subsec::5.4.3::ent::1,stage2,is related to,0.786361563205719,8,horizontal,entity_related,5.4.2,5.4.3,PML,PML,Cross-Validation,Population Risk
+PML::subsec::5.4.3::ent::3,PML::subsec::5.4.3::ent::4,stage1,fits on,2.1791051983833314,9,horizontal,entity_related,5.4.3,5.4.3,PML,PML,Training Set,Model
+PML::subsec::5.5.2::ent::0,PML::subsec::5.5.2::ent::1,stage1,opposite of,2.1204864144325257,8,horizontal,entity_related,5.5.2,5.5.2,PML,PML,Type I Error,Type II Error
+PML::subsec::6.1.1::ent::0,PML::subsec::6.1.4::ent::1,stage2,is a type of,0.7927764773368835,9,horizontal,entity_related,6.1.1,6.1.4,PML,PML,Entropy,Entropy
+PML::subsec::6.1.1::ent::3,PML::subsec::6.1.1::ent::4,stage1,is a type of,2.128639614582062,9,horizontal,entity_related,6.1.1,6.1.1,PML,PML,Nats,Bits
+PML::subsec::6.1.3::ent::3,PML::subsec::6.1.3::ent::4,stage1,is a type of,2.1474970817565917,9,horizontal,entity_related,6.1.3,6.1.3,PML,PML,Machine Learning,Information Theory
+PML::subsec::6.1.4::ent::1,PML::subsec::6.3.6::ent::2,stage2,same concept,0.7916167020797729,9,horizontal,entity_related,6.1.4,6.3.6,PML,PML,Entropy,Entropy
+PML::subsec::6.1.4::ent::1,PML::subsec::6.3.7::ent::3,stage2,is a type of,0.784895157814026,8,horizontal,entity_related,6.1.4,6.3.7,PML,PML,Entropy,Entropy
+PML::subsec::6.2.1::ent::0,PML::subsec::6.2.5::ent::0,stage2,is a measure of,0.7866605043411254,9,horizontal,entity_related,6.2.1,6.2.5,PML,PML,Kullback-Leibler divergence,KL Divergence
+PML::subsec::6.2.1::ent::0,PML::subsec::6.2.6::ent::0,stage2,is a measure of,0.7683650851249695,9,horizontal,entity_related,6.2.1,6.2.6,PML,PML,Kullback-Leibler divergence,KL Divergence
+PML::subsec::6.2.2::ent::0,PML::subsec::6.2.2::ent::3,stage1,is a type of,2.169566297531128,9,horizontal,entity_related,6.2.2,6.2.2,PML,PML,KL Divergence,Distribution
+PML::subsec::6.2.2::ent::1,PML::subsec::6.2.2::ent::2,stage1,is another term for,2.1919867753982545,9,horizontal,entity_related,6.2.2,6.2.2,PML,PML,Entropy,Cross Entropy
+PML::subsec::6.2.3::ent::6,PML::subsec::6.2.6::ent::0,stage2,measured by,0.7885379791259766,9,horizontal,entity_related,6.2.3,6.2.6,PML,PML,Gaussian Distribution,KL Divergence
+PML::subsec::6.2.3::ent::6,PML::subsec::6.2.5::ent::0,stage2,measured by,0.7731263995170594,9,horizontal,entity_related,6.2.3,6.2.5,PML,PML,Gaussian Distribution,KL Divergence
+PML::subsec::6.2.4::ent::3,PML::subsec::6.2.4::ent::4,stage1,maximizes,2.175902211666107,9,horizontal,entity_related,6.2.4,6.2.4,PML,PML,Uniform Distribution,Entropy
+PML::subsec::6.2.5::ent::0,PML::subsec::6.2.6::ent::0,stage2,same concept,0.869923996925354,9,horizontal,entity_related,6.2.5,6.2.6,PML,PML,KL Divergence,KL Divergence
+PML::subsec::6.3.1::ent::0,PML::subsec::6.3.2::ent::0,stage2,is a re-expression of,0.7789524793624878,9,horizontal,entity_related,6.3.1,6.3.2,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.1::ent::0,PML::subsec::6.3.6::ent::0,stage2,is a definition of,0.7684383988380432,9,horizontal,entity_related,6.3.1,6.3.6,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.2::ent::0,PML::subsec::6.3.5::ent::0,stage2,is a variant of,0.8273900270462037,8,horizontal,entity_related,6.3.2,6.3.5,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.2::ent::0,PML::subsec::6.3.4::ent::0,stage2,defined in terms of other,0.7990565299987793,8,horizontal,entity_related,6.3.2,6.3.4,PML,PML,Mutual Information,Conditional Mutual Information
+PML::subsec::6.3.2::ent::0,PML::subsec::6.3.7::ent::1,stage2,is a,0.7971579551696777,8,horizontal,entity_related,6.3.2,6.3.7,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.2::ent::0,PML::subsec::6.3.6::ent::0,stage2,same thing,0.792970633506775,8,horizontal,entity_related,6.3.2,6.3.6,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.2::ent::1,PML::subsec::6.3.2::ent::2,stage1,equal to,2.1913140773773194,9,horizontal,entity_related,6.3.2,6.3.2,PML,PML,Joint Entropy,Conditional Entropy
+PML::subsec::6.3.2::ent::1,PML::subsec::6.3.3::ent::2,stage2,definition of,0.7813892841339112,9,horizontal,entity_related,6.3.2,6.3.3,PML,PML,Joint Entropy,Joint Entropy
+PML::subsec::6.3.2::ent::1,PML::subsec::6.3.3::ent::5,stage2,is related to,0.7776501059532166,8,horizontal,entity_related,6.3.2,6.3.3,PML,PML,Joint Entropy,Marginal Entropy
+PML::subsec::6.3.2::ent::1,PML::subsec::6.3.5::ent::1,stage2,is a type of,0.7735025525093079,8,horizontal,entity_related,6.3.2,6.3.5,PML,PML,Joint Entropy,Entropy
+PML::subsec::6.3.2::ent::5,PML::subsec::6.3.2::ent::7,stage1,updates to,2.1587635040283204,8,horizontal,entity_related,6.3.2,6.3.2,PML,PML,Information Gain,Independent Model
+PML::subsec::6.3.2::ent::5,PML::subsec::6.3.2::ent::6,stage1,defined in terms of,2.155865824222565,8,horizontal,entity_related,6.3.2,6.3.2,PML,PML,Information Gain,Joint Density Model
+PML::subsec::6.3.3::ent::1,PML::subsec::6.3.8::ent::2,stage2,is a special case of,0.776596212387085,8,horizontal,entity_related,6.3.3,6.3.8,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.3::ent::2,PML::subsec::6.3.5::ent::1,stage2,is a part of,0.773100757598877,9,horizontal,entity_related,6.3.3,6.3.5,PML,PML,Joint Entropy,Entropy
+PML::subsec::6.3.3::ent::5,PML::subsec::6.3.5::ent::1,stage2,is a type of,0.7737605810165405,8,horizontal,entity_related,6.3.3,6.3.5,PML,PML,Marginal Entropy,Entropy
+PML::subsec::6.3.4::ent::0,PML::subsec::6.3.6::ent::0,stage2,is a type of,0.7832278490066529,8,horizontal,entity_related,6.3.4,6.3.6,PML,PML,Conditional Mutual Information,Mutual Information
+PML::subsec::6.3.4::ent::1,PML::subsec::6.3.8::ent::2,stage2,is a variant of,0.8335425853729248,8,horizontal,entity_related,6.3.4,6.3.8,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.4::ent::1,PML::subsec::6.3.8::ent::3,stage2,part of a chain,0.7918126344680787,9,horizontal,entity_related,6.3.4,6.3.8,PML,PML,Mutual Information,Chain Rule for Mutual Information
+PML::subsec::6.3.4::ent::3,PML::subsec::6.3.8::ent::3,stage2,generalizes,0.8040701150894165,8,horizontal,entity_related,6.3.4,6.3.8,PML,PML,Chain Rule for Mutual Information,Chain Rule for Mutual Information
+PML::subsec::6.3.5::ent::0,PML::subsec::6.3.6::ent::0,stage2,is a type of,0.7808515548706054,9,horizontal,entity_related,6.3.5,6.3.6,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.6::ent::0,PML::subsec::6.3.7::ent::1,stage2,is a type of,0.8800565958023071,8,horizontal,entity_related,6.3.6,6.3.7,PML,PML,Mutual Information,Mutual Information
+PML::subsec::6.3.6::ent::1,PML::subsec::6.3.7::ent::3,stage2,is a type of,0.8164653539657593,9,horizontal,entity_related,6.3.6,6.3.7,PML,PML,Conditional Entropy,Entropy
+PML::subsec::6.3.6::ent::2,PML::subsec::6.3.7::ent::3,stage2,same concept,0.8935837626457215,9,horizontal,entity_related,6.3.6,6.3.7,PML,PML,Entropy,Entropy
+PML::subsec::6.3.6::ent::3,PML::subsec::6.3.7::ent::1,stage2,is a type of,0.7931324601173402,9,horizontal,entity_related,6.3.6,6.3.7,PML,PML,Normalized Mutual Information,Mutual Information
+PML::subsec::6.3.8::ent::4,PML::subsec::6.3.9::ent::3,stage2,is a type of,0.7930228471755982,8,horizontal,entity_related,6.3.8,6.3.9,PML,PML,Information,Information
+PML::subsec::6.3.10::ent::1,PML::subsec::6.3.2::ent::0,stage2,is a type of,0.7833361387252809,9,horizontal,entity_related,6.3.10,6.3.2,PML,PML,Mutual information,Mutual Information
+PML::subsec::6.3.10::ent::1,PML::subsec::6.3.7::ent::1,stage2,is a type of,0.7773188710212708,9,horizontal,entity_related,6.3.10,6.3.7,PML,PML,Mutual information,Mutual Information
+PML::subsec::6.3.10::ent::1,PML::subsec::6.3.6::ent::0,stage2,is a type of,0.7747500300407411,9,horizontal,entity_related,6.3.10,6.3.6,PML,PML,Mutual information,Mutual Information
+PML::subsec::6.3.10::ent::2,PML::subsec::6.3.3::ent::0,stage2,defined as,0.8333556890487671,9,horizontal,entity_related,6.3.10,6.3.3,PML,PML,Conditional entropy,Conditional Entropy
+PML::subsec::6.3.10::ent::2,PML::subsec::6.3.3::ent::5,stage2,part of,0.8010722637176514,8,horizontal,entity_related,6.3.10,6.3.3,PML,PML,Conditional entropy,Marginal Entropy
+PML::subsec::6.3.10::ent::2,PML::subsec::6.3.3::ent::2,stage2,is a component of,0.7972397089004517,8,horizontal,entity_related,6.3.10,6.3.3,PML,PML,Conditional entropy,Joint Entropy
+PML::subsec::7.2.1::ent::0,PML::subsec::7.2.1::ent::2,stage1,is a type of,2.138836479187012,9,horizontal,entity_related,7.2.1,7.2.1,PML,PML,Inner Product,Vector
+PML::subsec::7.2.2::ent::2,PML::subsec::7.2.3::ent::2,stage2,is a type of,0.7895987749099731,9,horizontal,entity_related,7.2.2,7.2.3,PML,PML,Inner Product,Inner Product
+PML::subsec::7.3.2::ent::5,PML::subsec::7.3.2::ent::6,stage1,is a type of,2.146790158748627,8,horizontal,entity_related,7.3.2,7.3.2,PML,PML,Submatrix H,Submatrix E
+PML::subsec::7.3.2::ent::5,PML::subsec::7.3.2::ent::8,stage1,is a type of,2.145237159729004,8,horizontal,entity_related,7.3.2,7.3.2,PML,PML,Submatrix H,Submatrix G
+PML::subsec::7.3.2::ent::5,PML::subsec::7.3.2::ent::7,stage1,is a part of,2.1349645137786863,9,horizontal,entity_related,7.3.2,7.3.2,PML,PML,Submatrix H,Submatrix F
+PML::subsec::7.3.2::ent::6,PML::subsec::7.3.2::ent::7,stage1,is a type of,2.1594526529312135,8,horizontal,entity_related,7.3.2,7.3.2,PML,PML,Submatrix E,Submatrix F
+PML::subsec::7.3.2::ent::6,PML::subsec::7.3.2::ent::8,stage1,is a part of,2.157026469707489,8,horizontal,entity_related,7.3.2,7.3.2,PML,PML,Submatrix E,Submatrix G
+PML::subsec::7.3.2::ent::7,PML::subsec::7.3.2::ent::8,stage1,is a type of,2.144949734210968,8,horizontal,entity_related,7.3.2,7.3.2,PML,PML,Submatrix F,Submatrix G
+PML::subsec::7.3.5::ent::3,PML::subsec::7.3.5::ent::4,stage1,measured by,2.1692097425460815,8,horizontal,entity_related,7.3.5,7.3.5,PML,PML,Mean,Covariance
+PML::subsec::7.4.1::ent::0,PML::subsec::7.4.2::ent::2,stage2,is a type of,0.7891380429267884,9,horizontal,entity_related,7.4.1,7.4.2,PML,PML,Eigenvalue,Eigenvalue
+PML::subsec::7.4.1::ent::0,PML::subsec::7.4.8::ent::1,stage2,is the same thing as,0.7872716188430786,8,horizontal,entity_related,7.4.1,7.4.8,PML,PML,Eigenvalue,Eigenvalue
+PML::subsec::7.4.3::ent::5,PML::subsec::7.4.3::ent::6,stage1,opposite of,2.1422164916992186,8,horizontal,entity_related,7.4.3,7.4.3,PML,PML,Positive Definite Matrix,Negative Definite Matrix
+PML::subsec::7.4.3::ent::5,PML::subsec::7.4.4::ent::1,stage2,is a type of,0.7923095941543579,9,horizontal,entity_related,7.4.3,7.4.4,PML,PML,Positive Definite Matrix,Positive Definite Matrix
+PML::subsec::7.4.5::ent::3,PML::subsec::7.4.5::ent::4,stage1,is a type of,2.1511821508407594,9,horizontal,entity_related,7.4.5,7.4.5,PML,PML,Diagonalization,Singular Value Decomposition
+PML::subsec::7.4.6::ent::0,PML::subsec::7.4.7::ent::2,stage2,is a variant of,0.8001537322998047,9,horizontal,entity_related,7.4.6,7.4.7,PML,PML,Power method,Power Method
+PML::subsec::7.4.7::ent::0,PML::subsec::7.4.7::ent::4,stage1,used in deflation,2.123567593097687,8,horizontal,entity_related,7.4.7,7.4.7,PML,PML,Eigenvector,Matrix
+PML::subsec::7.5.1::ent::0,PML::subsec::7.5.4::ent::0,stage2,is a part of,0.8297034859657287,9,horizontal,entity_related,7.5.1,7.5.4,PML,PML,Singular Value Decomposition (SVD),Singular Value Decomposition (SVD)
+PML::subsec::7.5.1::ent::0,PML::subsec::7.5.2::ent::0,stage2,same concept,0.7874928116798401,10,horizontal,entity_related,7.5.1,7.5.2,PML,PML,Singular Value Decomposition (SVD),Singular Value Decomposition (SVD)
+PML::subsec::7.5.2::ent::0,PML::subsec::7.5.2::ent::1,stage1,are equivalent,2.1433329343795777,9,horizontal,entity_related,7.5.2,7.5.2,PML,PML,Singular Value Decomposition (SVD),Eigenvalue Decomposition (EVD)
+PML::subsec::7.5.2::ent::0,PML::subsec::7.5.4::ent::0,stage2,is a variant of,0.7854831933975219,9,horizontal,entity_related,7.5.2,7.5.4,PML,PML,Singular Value Decomposition (SVD),Singular Value Decomposition (SVD)
+PML::subsec::7.5.2::ent::3,PML::subsec::7.5.2::ent::5,stage1,related to the decomposition of,2.1858346462249756,8,horizontal,entity_related,7.5.2,7.5.2,PML,PML,Eigenvector,Matrix ATA
+PML::subsec::7.5.3::ent::2,PML::subsec::7.5.3::ent::6,stage1,is a factor of,2.1674236059188843,9,horizontal,entity_related,7.5.3,7.5.3,PML,PML,Singular Value Decomposition (SVD),Matrix USVT
+PML::subsec::7.5.3::ent::3,PML::subsec::7.5.3::ent::5,stage1,is a type of,2.177013325691223,9,horizontal,entity_related,7.5.3,7.5.3,PML,PML,Matrix ATA,Matrix AT
+PML::subsec::7.5.4::ent::1,PML::subsec::7.5.4::ent::7,stage1,defined on,2.154268765449524,9,horizontal,entity_related,7.5.4,7.5.4,PML,PML,Left Singular Vectors,Matrix A
+PML::subsec::7.5.4::ent::3,PML::subsec::7.5.4::ent::7,stage1,is a part of,2.125657248497009,8,horizontal,entity_related,7.5.4,7.5.4,PML,PML,Range of a Matrix,Matrix A
+PML::subsec::7.5.5::ent::1,PML::subsec::7.5.5::ent::6,stage1,is a part of,2.126911735534668,8,horizontal,entity_related,7.5.5,7.5.5,PML,PML,SVD Decomposition,V
+PML::subsec::7.5.5::ent::4,PML::subsec::7.5.5::ent::8,stage1,related to error in process,2.139618718624115,8,horizontal,entity_related,7.5.5,7.5.5,PML,PML,Aˆ,Error
+PML::subsec::7.6.1::ent::2,PML::subsec::7.6.2::ent::2,stage2,is a type of,0.7969325423240662,8,horizontal,entity_related,7.6.1,7.6.2,PML,PML,Upper Triangular Matrix,Upper Triangular Matrix
+PML::subsec::7.6.1::ent::5,PML::subsec::7.6.2::ent::3,stage2,is a type of,0.8268208265304565,8,horizontal,entity_related,7.6.1,7.6.2,PML,PML,Square Matrix,Matrix A
+PML::subsec::7.6.2::ent::5,PML::subsec::7.6.2::ent::6,stage1,is a type of,2.1659180998802183,9,horizontal,entity_related,7.6.2,7.6.2,PML,PML,Machine Learning,Linear Algebra
+PML::subsec::7.6.3::ent::5,PML::subsec::7.6.3::ent::6,stage1,is implemented by,2.192600357532501,9,horizontal,entity_related,7.6.3,7.6.3,PML,PML,NumPy,np.linalg.cholesky
+PML::subsec::7.7.1::ent::2,PML::subsec::7.7.1::ent::3,stage1,related result,2.120577502250671,8,horizontal,entity_related,7.7.1,7.7.1,PML,PML,Vector b,Vector x
+PML::subsec::7.7.2::ent::3,PML::subsec::7.7.2::ent::4,stage1,author of,2.185414361953735,9,horizontal,entity_related,7.7.2,7.7.2,PML,PML,Stephen Boyd,Lecture Notes
+PML::subsec::7.8.1::ent::1,PML::subsec::7.8.1::ent::3,stage1,defined as,2.182856571674347,9,horizontal,entity_related,7.8.1,7.8.1,PML,PML,Function,Limit
+PML::subsec::7.8.1::ent::1,PML::subsec::7.8.1::ent::4,stage1,defined as,2.1606893301010133,9,horizontal,entity_related,7.8.1,7.8.1,PML,PML,Function,Difference Quotient
+PML::subsec::7.8.1::ent::3,PML::subsec::7.8.1::ent::4,stage1,defined as,2.1472142696380616,9,horizontal,entity_related,7.8.1,7.8.1,PML,PML,Limit,Difference Quotient
+PML::subsec::7.8.2::ent::0,PML::subsec::7.8.3::ent::1,stage2,is a type of,0.8046191453933716,8,horizontal,entity_related,7.8.2,7.8.3,PML,PML,Gradient,Gradient
+PML::subsec::7.8.2::ent::1,PML::subsec::7.8.5::ent::2,stage2,is a type of,0.7961815595626831,9,horizontal,entity_related,7.8.2,7.8.5,PML,PML,Partial Derivative,Partial Derivatives
+PML::subsec::7.8.3::ent::1,PML::subsec::7.8.6::ent::2,stage2,is a type of,0.7918838024139405,8,horizontal,entity_related,7.8.3,7.8.6,PML,PML,Gradient,Gradient
+PML::subsec::8.2.3::ent::1,PML::subsec::8.2.3::ent::4,stage1,related to convergence rate,2.1707914590835573,8,horizontal,entity_related,8.2.3,8.2.3,PML,PML,Hessian Matrix,Local Optimum
+PML::subsec::8.3.2::ent::2,PML::subsec::8.3.2::ent::3,stage1,related to,2.1719040751457213,8,horizontal,entity_related,8.3.2,8.3.2,PML,PML,Gradient,Step direction
+PML::subsec::8.3.3::ent::1,PML::subsec::8.3.3::ent::4,stage1,is a type of,2.1628645300865172,9,horizontal,entity_related,8.3.3,8.3.3,PML,PML,Newton's Method,Quadratic Approximation
+PML::subsec::8.4.1::ent::0,PML::subsec::8.4.4::ent::1,stage2,same thing,0.8023134469985962,10,horizontal,entity_related,8.4.1,8.4.4,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent (SGD)
+PML::subsec::8.4.1::ent::0,PML::subsec::8.4.5::ent::0,stage2,clarifies,0.7911790609359741,8,horizontal,entity_related,8.4.1,8.4.5,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent
+PML::subsec::8.4.1::ent::0,PML::subsec::8.4.2::ent::0,stage2,same concept,0.791130781173706,9,horizontal,entity_related,8.4.1,8.4.2,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent
+PML::subsec::8.4.1::ent::0,PML::subsec::8.4.3::ent::0,stage2,describes,0.7681838035583497,8,horizontal,entity_related,8.4.1,8.4.3,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent
+PML::subsec::8.4.2::ent::0,PML::subsec::8.4.4::ent::1,stage2,same concept,0.7703045368194581,9,horizontal,entity_related,8.4.2,8.4.4,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent (SGD)
+PML::subsec::8.4.3::ent::0,PML::subsec::8.4.4::ent::1,stage2,same concept,0.7820662736892701,10,horizontal,entity_related,8.4.3,8.4.4,PML,PML,Stochastic Gradient Descent,Stochastic Gradient Descent (SGD)
+PML::subsec::8.4.3::ent::3,PML::subsec::8.4.3::ent::4,stage1,is a type of,2.168998456001282,9,horizontal,entity_related,8.4.3,8.4.3,PML,PML,Robbins-Monro Conditions,Learning Rate Schedule
+PML::subsec::8.4.4::ent::1,PML::subsec::8.4.5::ent::0,stage2,same concept,0.7811015367507934,9,horizontal,entity_related,8.4.4,8.4.5,PML,PML,Stochastic Gradient Descent (SGD),Stochastic Gradient Descent
+PML::subsec::8.5.3::ent::0,PML::subsec::8.5.5::ent::2,stage2,is a type of,0.803734302520752,9,horizontal,entity_related,8.5.3,8.5.5,PML,PML,Linear Programming,Linear Programming
+PML::subsec::8.5.3::ent::4,PML::subsec::8.5.4::ent::2,stage2,is a type of,0.8142374396324158,8,horizontal,entity_related,8.5.3,8.5.4,PML,PML,Linear Constraints,Linear Equality Constraints
+PML::subsec::8.5.3::ent::4,PML::subsec::8.5.4::ent::3,stage2,is a type of,0.7717486381530763,8,horizontal,entity_related,8.5.3,8.5.4,PML,PML,Linear Constraints,Linear Inequality Constraints
+PML::subsec::8.5.3::ent::8,PML::subsec::8.5.5::ent::4,stage2,defined by,0.7700036287307739,8,horizontal,entity_related,8.5.3,8.5.5,PML,PML,b,Linear Constraints
+PML::subsec::8.7.2::ent::0,PML::subsec::8.7.3::ent::1,stage2,is a variant of,0.7885530352592469,9,horizontal,entity_related,8.7.2,8.7.3,PML,PML,Expectation Maximization algorithm,Expectation-Maximization Algorithm
+PML::subsec::9.2.1::ent::1,PML::subsec::9.2.1::ent::2,stage1,is a type of,2.163047170639038,9,horizontal,entity_related,9.2.1,9.2.1,PML,PML,Quadratic Function,Gaussian Class-Conditionals
+PML::subsec::9.2.6::ent::4,PML::subsec::9.2.6::ent::8,stage1,is a parameter of,2.187972939014435,9,horizontal,entity_related,9.2.6,9.2.6,PML,PML,K-1 dimensions,K
+PML::subsec::9.2.6::ent::5,PML::subsec::9.2.6::ent::7,stage1,is a type of,2.176857650279999,8,horizontal,entity_related,9.2.6,9.2.6,PML,PML,Eigendecomposition,Class posterior
+PML::subsec::9.2.6::ent::5,PML::subsec::9.2.6::ent::6,stage1,related concept,2.1654188871383666,8,horizontal,entity_related,9.2.6,9.2.6,PML,PML,Eigendecomposition,Log likelihood
+PML::subsec::9.2.6::ent::6,PML::subsec::9.2.6::ent::7,stage1,related concepts,2.1799621105194094,9,horizontal,entity_related,9.2.6,9.2.6,PML,PML,Log likelihood,Class posterior
+PML::subsec::9.3.2::ent::0,PML::subsec::9.3.4::ent::0,stage2,same as,0.9,10,horizontal,entity_related,9.3.2,9.3.4,PML,PML,Naive Bayes Classifier,Naive Bayes Classifier
+PML::subsec::9.4.1::ent::1,PML::subsec::9.4.1::ent::5,stage1,is related to,2.1678407073020933,8,horizontal,entity_related,9.4.1,9.4.1,PML,PML,Generative Classifiers,Joint Distribution
+PML::subsec::9.4.1::ent::1,PML::subsec::9.4.1::ent::4,stage1,is a type of,2.164441740512848,8,horizontal,entity_related,9.4.1,9.4.1,PML,PML,Generative Classifiers,Conditional Distribution
+PML::subsec::9.4.1::ent::2,PML::subsec::9.4.1::ent::3,stage1,is related to,2.125040555000305,8,horizontal,entity_related,9.4.1,9.4.1,PML,PML,Predictive Accuracy,Feature Preprocessing

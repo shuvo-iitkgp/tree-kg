@@ -1,0 +1,6 @@
+baseline_num_nodes: 5053
+final_num_nodes: 5053
+delta_num_nodes: 0
+baseline_num_edges: 12136
+final_num_edges: 12636
+delta_num_edges: 500

@@ -1,0 +1,31 @@
+u,v,stage,relation_label,pred_score,llm_strength,kind,edge_type,u_subsec,v_subsec,u_book,v_book,u_label,v_label
+PML::subsec::4.2.3::ent::5,PML::subsec::4.2.3::ent::6,stage1,is a part of,2.1973264098167418,8,horizontal,entity_related,4.2.3,4.2.3,PML,PML,N1,N0
+PML::subsec::17.2.6::ent::0,PML::subsec::17.2.6::ent::9,stage1,is a type of,2.1947552084922792,9,horizontal,entity_related,17.2.6,17.2.6,PML,PML,Gaussian Process Regression,Gaussian Process
+PML::subsec::3.3.3::ent::0,PML::subsec::3.3.3::ent::3,stage1,is a type of,2.193900442123413,8,horizontal,entity_related,3.3.3,3.3.3,PML,PML,Gaussian Prior,Gaussian
+PML::subsec::2.7.1::ent::4,PML::subsec::2.7.1::ent::5,stage1,located in,2.193268120288849,10,horizontal,entity_related,2.7.1,2.7.1,PML,PML,Dublin,Ireland
+PML::subsec::7.6.3::ent::5,PML::subsec::7.6.3::ent::6,stage1,is implemented by,2.192600357532501,9,horizontal,entity_related,7.6.3,7.6.3,PML,PML,NumPy,np.linalg.cholesky
+PML::subsec::23.3.4::ent::0,PML::subsec::23.3.4::ent::4,stage1,is a type of,2.1922823190689087,9,horizontal,entity_related,23.3.4,23.3.4,PML,PML,Matrix Factorization,Similarity Matrix
+PML::subsec::17.4.2::ent::2,PML::subsec::17.4.2::ent::5,stage1,is a type of,2.192102789878845,9,horizontal,entity_related,17.4.2,17.4.2,PML,PML,L1VM,RBF Kernel
+PML::subsec::6.2.2::ent::1,PML::subsec::6.2.2::ent::2,stage1,is another term for,2.1919867753982545,9,horizontal,entity_related,6.2.2,6.2.2,PML,PML,Entropy,Cross Entropy
+PML::subsec::17.4.2::ent::1,PML::subsec::17.4.2::ent::5,stage1,is a type of,2.191657614707947,9,horizontal,entity_related,17.4.2,17.4.2,PML,PML,L2VM,RBF Kernel
+PML::subsec::20.5.1::ent::1,PML::subsec::20.5.1::ent::2,stage1,is a component of,2.1914913177490236,9,horizontal,entity_related,20.5.1,20.5.1,PML,PML,Singular Value Decomposition,Term-Frequency Count Matrix
+PML::subsec::6.3.2::ent::1,PML::subsec::6.3.2::ent::2,stage1,equal to,2.1913140773773194,9,horizontal,entity_related,6.3.2,6.3.2,PML,PML,Joint Entropy,Conditional Entropy
+PML::subsec::20.4.8::ent::1,PML::subsec::20.4.8::ent::2,stage1,is a type of,2.1898229837417604,8,horizontal,entity_related,20.4.8,20.4.8,PML,PML,PCA,kPCA
+PML::subsec::22.1.4::ent::0,PML::subsec::22.1.4::ent::2,stage1,is a type of,2.1888546347618103,9,horizontal,entity_related,22.1.4,22.1.4,PML,PML,Autoencoder,Matrix Factorization
+PML::subsec::3.3.1::ent::3,PML::subsec::3.3.1::ent::6,stage1,conjugate prior for,2.188330602645874,9,horizontal,entity_related,3.3.1,3.3.1,PML,PML,Gaussian Prior,Gaussian Likelihood
+PML::subsec::23.4.1::ent::2,PML::subsec::23.4.1::ent::3,stage1,co-authored,2.188239336013794,9,horizontal,entity_related,23.4.1,23.4.1,PML,PML,Scarselli et al.,Li et al.
+PML::subsec::9.2.6::ent::4,PML::subsec::9.2.6::ent::8,stage1,is a parameter of,2.187972939014435,9,horizontal,entity_related,9.2.6,9.2.6,PML,PML,K-1 dimensions,K
+PML::subsec::4.2.4::ent::0,PML::subsec::4.2.4::ent::1,stage1,is a type of,2.1875587701797485,9,horizontal,entity_related,4.2.4,4.2.4,PML,PML,Maximum Likelihood Estimation,Categorical Distribution
+PML::subsec::20.4.8::ent::1,PML::subsec::20.4.8::ent::3,stage1,is a type of,2.1874106407165526,8,horizontal,entity_related,20.4.8,20.4.8,PML,PML,PCA,Isomap
+PML::subsec::3.1.4::ent::0,PML::subsec::3.1.4::ent::3,stage1,discussed in context of,2.186470079421997,8,horizontal,entity_related,3.1.4,3.1.4,PML,PML,Correlation,Violent crime rates
+PML::subsec::23.6.1::ent::0,PML::subsec::23.6.1::ent::1,stage1,is a type of,2.1862666964530946,9,horizontal,entity_related,23.6.1,23.6.1,PML,PML,Graph,Manifold
+PML::subsec::4.6.4::ent::1,PML::subsec::4.6.4::ent::6,stage1,is a parameter of,2.1861279368400575,9,horizontal,entity_related,4.6.4,4.6.4,PML,PML,Gaussian distribution,Mean
+PML::subsec::3.1.4::ent::0,PML::subsec::3.1.4::ent::2,stage1,describes,2.185986351966858,8,horizontal,entity_related,3.1.4,3.1.4,PML,PML,Correlation,Ice cream sales
+PML::subsec::23.5.2::ent::4,PML::subsec::23.5.2::ent::5,stage1,is related to,2.185870122909546,8,horizontal,entity_related,23.5.2,23.5.2,PML,PML,Random Walk Methods,Node Label Information
+PML::subsec::7.5.2::ent::3,PML::subsec::7.5.2::ent::5,stage1,related to the decomposition of,2.1858346462249756,8,horizontal,entity_related,7.5.2,7.5.2,PML,PML,Eigenvector,Matrix ATA
+PML::subsec::20.4.8::ent::2,PML::subsec::20.4.8::ent::3,stage1,are types of,2.1858010292053223,8,horizontal,entity_related,20.4.8,20.4.8,PML,PML,kPCA,Isomap
+PML::subsec::7.7.2::ent::3,PML::subsec::7.7.2::ent::4,stage1,author of,2.185414361953735,9,horizontal,entity_related,7.7.2,7.7.2,PML,PML,Stephen Boyd,Lecture Notes
+PML::subsec::20.4.7::ent::2,PML::subsec::20.4.7::ent::3,stage1,used in,2.1844523787498473,9,horizontal,entity_related,20.4.7,20.4.7,PML,PML,Kernel,kPCA
+PML::subsec::21.3.4::ent::3,PML::subsec::21.3.4::ent::4,stage1,is a type of,2.1844013810157774,8,horizontal,entity_related,21.3.4,21.3.4,PML,PML,Reconstruction Error,Optimal Solution
+PML::subsec::23.6.1::ent::0,PML::subsec::23.6.1::ent::2,stage1,is a part of,2.183097720146179,9,horizontal,entity_related,23.6.1,23.6.1,PML,PML,Graph,Nodes
+PML::subsec::7.8.1::ent::1,PML::subsec::7.8.1::ent::3,stage1,defined as,2.182856571674347,9,horizontal,entity_related,7.8.1,7.8.1,PML,PML,Function,Limit
